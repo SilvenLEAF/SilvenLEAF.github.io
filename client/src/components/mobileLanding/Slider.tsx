@@ -5,17 +5,17 @@ import sliderImages from './SliderImages';
 import React, { useState } from 'react'
 // Import Swiper React components
 
-import { Swiper, SwiperSlide } from 'swiper/react/swiper-react.js';
+import { Swiper, SwiperSlide } from 'swiper/react';
 
-import SwiperCore, { EffectCoverflow, Controller, Navigation, Pagination, Scrollbar, Autoplay } from 'swiper';
+import { EffectCoverflow, Controller, Navigation, Pagination, Scrollbar, Autoplay } from 'swiper/modules';
 
 // Styles must use direct files imports
-import 'swiper/swiper.scss'; // core Swiper
-import 'swiper/modules/navigation/navigation.scss'; // Navigation module
-import 'swiper/modules/pagination/pagination.scss'; // Pagination module
+import 'swiper/css'; // core Swiper
+import 'swiper/css/navigation'; // Navigation module
+import 'swiper/css/pagination'; // Pagination module
 
 
-SwiperCore.use([EffectCoverflow, Controller, Navigation, Pagination, Scrollbar, Autoplay]);
+
 
 function Slider() {
 
@@ -23,6 +23,7 @@ function Slider() {
   return (
     <>
       <Swiper
+        modules={[EffectCoverflow, Controller, Navigation, Pagination, Scrollbar, Autoplay]}
         controller={{ control: controlledSwiper }}
         spaceBetween={25}
         slidesPerView={3}

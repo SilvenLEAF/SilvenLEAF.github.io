@@ -1,7 +1,6 @@
 import "../../styles/Landing.scss";
 
 import React, { useState } from "react";
-import { url } from "inspector";
 
 function Landing() {
   const [isFace, setIsFace] = useState(false);
