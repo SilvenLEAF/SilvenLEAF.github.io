@@ -33,7 +33,7 @@ function About() {
         <div className="myAboutQA">
           <div className="myAboutTitle">Son of</div>
           <div className="myAboutAnswer">
-            Mihir Kanti Sarma (Moti Sarma) and Asha Rani Sarma
+            Mihir Kanti Sarma and Asha Rani Sarma
           </div>
         </div>
 
@@ -69,8 +69,8 @@ function About() {
         <div className="myAboutQA">
           <div className="myAboutTitle">Hobbies</div>
           <div className="myAboutAnswer">
-            Reading Chinese Novels, Watching Wuxia or Fluffy Chinese Dramas,
-            Listening to JPOP and CPOP, Problem Solving
+            Chinese Novels (mainly XianXia), Fluffy Chinese Dramas,
+            JPOP and CPOP, Problem Solving and Programming
           </div>
         </div>
 
@@ -90,7 +90,9 @@ function About() {
         <div className="myAboutQA">
           <div className="myAboutTitle">Dream</div>
           <div className="myAboutAnswer">
-            化身为 绝对的《精霊龍神》《灵龙神》
+            《以梦为魂——与你相见——明日之我》
+            <br />
+            【昨日より今日———今日より明日へ】
           </div>
         </div>
       </div>

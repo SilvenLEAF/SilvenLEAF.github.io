@@ -1,13 +1,14 @@
 
 import React from 'react';
 import '../../styles/Xperience.scss';
+import SectionTitle from '../common/SectionTitle';
 
 function Xperience() {
 
 
   return (
     <div id="experienceSection" className="scrollspy container myHomeSectionTitleHolder myContactMeTitleHolder" >
-      <div className="myHomeSectionTitle">Xperience</div>
+      <SectionTitle>Xperience</SectionTitle>
 
       <p className="myExperienceParagraph" style={{ marginBottom: "50px", userSelect: "text" }} >
         <div className="companyNameHolder">

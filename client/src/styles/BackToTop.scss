@@ -1,0 +1,25 @@
+.back-to-top {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  z-index: 1001;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 17px;
+  background: #a83e32;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(117, 34, 35, .23), 0 0 0 4px rgba(255, 252, 248, .86);
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+.back-to-top:hover, .back-to-top:focus { background: #8e3029; color: #fff; }
+.back-to-top:hover { transform: translateY(-4px); box-shadow: 0 15px 28px rgba(117, 34, 35, .3), 0 0 0 4px rgba(255, 252, 248, .86); }
+.back-to-top svg { width: 23px; height: 23px; transition: transform .2s ease; }
+.back-to-top:hover svg { transform: translateY(-2px); }
+.back-to-top-spark { position: absolute; top: -7px; right: -4px; color: #c98873; font-size: 15px; line-height: 1; }
+@media (max-width: 800px) { .back-to-top { width: 46px; height: 46px; right: 20px; bottom: 22px; border-radius: 15px; } .back-to-top--above-nav { bottom: 72px; } }
+@media (prefers-reduced-motion: reduce) { .back-to-top, .back-to-top svg { transition: none; } .back-to-top:hover, .back-to-top:hover svg { transform: none; } }

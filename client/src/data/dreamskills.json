@@ -1,0 +1,43 @@
+{
+  "eyebrow": "A GLIMPSE OF TOMORROW",
+  "title": "The skills I'm growing into.",
+  "description": "A little collection of the things I hope to carry into the future.",
+  "sections": [
+    {
+      "id": "engineering",
+      "title": "Engineering",
+      "icon": "✳",
+      "skills": [
+        "Data structures & algorithms",
+        "System design",
+        "Distributed systems"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud & DevOps",
+      "icon": "☁",
+      "skills": [
+        "DevOps Engineer (Microsoft Certified - AZ 401)",
+        "DevOps Engineer (Google Certified - PCDE)"
+      ]
+    },
+    {
+      "id": "craft",
+      "title": "The craft",
+      "icon": "✦",
+      "skills": [
+        "The Seeker",
+        "",
+        "Linux Maestro",
+        "Bug Hunter and Cyber Sentinel",
+        "QA Engineer (Clean Code, Refactoring)",
+        "",
+        "Networking Specialist",
+        "Databases Specialist (SQL)",
+        "",
+        "AI Engineer"
+      ]
+    }
+  ]
+}

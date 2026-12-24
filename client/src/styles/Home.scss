@@ -41,33 +41,50 @@
 
 
 
-#myBackToTopButton {
-  width: 70px;
-  height: 70px;
-  border-radius: 50%;
-  background-color: $themeColor;
 
-  display: none;
-  // display: flex;  it will become flex on scroll
-  justify-content: center;
-  align-items: center;
+.mobile-project-preview { width: 88%; margin: -24px auto 75px; }
+.mobile-preview-heading { display: flex; justify-content: space-between; align-items: center; margin: 0 0 18px; color: #8a8584; font-size: .68rem; font-weight: 800; letter-spacing: .14em; }
+.mobile-preview-heading a { color: #ba202b; letter-spacing: 0; font-size: .8rem; }
+.myHomeSectionTitleHolder .myHomeSectionTitle { font-size: clamp(3.5rem, 6vw, 5.8rem); letter-spacing: -.04em; color: #252125; }
+.myHomeSectionTitleHolder .myHomeSectionTitle::after { content: '.'; color: #c51d2b; }
 
-  border: 7px solid $bodyBG;
-  color: #fff;
-  font-size: 200%;
-
-  position: fixed;
-  bottom: 40px;
-  right: 40px;
-
-
-  @include mQ(800px){
-    width: 60px;
-    height: 60px;
-
-    font-size: 190%;
-
-    bottom: 70px;
-    right: 20px;
+/* Scroll animations are progressive enhancement: content remains visible when
+   scroll timelines are unsupported or reduced motion is requested. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .mySkillSectionHolder, .myProjectHolder {
+      animation: reveal-on-scroll linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+    .mySkillSectionHolder:focus-within, .myProjectHolder:focus-within {
+      animation: none;
+    }
   }
+}
+@keyframes reveal-on-scroll {
+  from { opacity: .4; translate: 0 22px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+/* Each heading settles in as it enters the viewport; text is visible by default. */
+.myHomeSectionTitleHolder .myHomeSectionTitle { line-height: 1.12; margin-top: 0; }
+.section-title-letter { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .myHomeSectionTitle.is-visible .section-title-letter {
+    animation: section-letter-in 550ms cubic-bezier(.2,.7,.2,1) both;
+    animation-delay: calc(var(--letter-index) * 35ms);
+  }
+  .myHomeSectionTitle.is-visible::after {
+    display: inline-block;
+    animation: section-dot-in 550ms cubic-bezier(.2,1.5,.4,1) 300ms both;
+  }
+}
+@keyframes section-letter-in {
+  from { opacity: .45; transform: translateY(16px) rotate(-4deg); }
+  to { opacity: 1; transform: translateY(0) rotate(0); }
+}
+@keyframes section-dot-in {
+  from { opacity: .4; transform: translateY(-12px) scale(.7); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }

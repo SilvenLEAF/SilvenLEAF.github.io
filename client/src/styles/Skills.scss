@@ -78,3 +78,12 @@
   }
 
 }
+.mySkillSectionHolder { border: 1px solid #f0e9e8; box-shadow: 0 16px 45px rgba(60, 35, 37, .06); transition: transform .25s, box-shadow .25s; }
+.mySkillSectionHolder:hover { transform: translateY(-6px); box-shadow: 0 22px 50px rgba(60, 35, 37, .12); }
+.mySkillSectionHolder .mySkillSectionIcon { box-shadow: 0 8px 22px rgba(197, 29, 43, .2); }
+@media (prefers-reduced-motion: reduce) { .mySkillSectionHolder { transition: none; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mySkillSectionIcon img { transition: transform 250ms ease; }
+  .mySkillSectionHolder:hover .mySkillSectionIcon img { transform: rotate(-8deg) scale(1.08); }
+}

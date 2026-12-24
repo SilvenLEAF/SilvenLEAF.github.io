@@ -1,7 +1,7 @@
 import '../../styles/MobileFooterNav.scss'
 
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { consumeJourney, useJourneyVisibility } from '../roadmap/visibility'
 
 
 
@@ -10,6 +10,7 @@ import { Link } from 'react-router-dom'
 
 
 function MobileFooterNav() {
+  const showJourney = useJourneyVisibility();
   return (
     <div id="myMobileFooterNav" className="container hide-on-large-only">
 
@@ -71,6 +72,7 @@ function MobileFooterNav() {
 
 
 
+      {showJourney && <div><div className="myFooterIcons"><a href="/?roadmap" aria-label="Open My Dream" onClick={consumeJourney}><i className="fas fa-lock" aria-hidden="true"></i> My Dream</a></div></div>}
     </div>
   )
 }

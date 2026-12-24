@@ -9,8 +9,8 @@ function ImageLeft({ title, links, images, technology, description }: IProjectDa
 
       <div>
         <div className="myProjectImageHolder">
-          <img src={images.image3d} alt="" className="my3dProjectImage" />
-          <img src={images.image2d} alt="" className="my2dProjectImage" />
+          <img src={images.image3d} alt="" loading="lazy" decoding="async" className="my3dProjectImage" />
+          <img src={images.image2d} alt="" loading="lazy" decoding="async" className="my2dProjectImage" />
         </div>
       </div>
 
@@ -18,10 +18,10 @@ function ImageLeft({ title, links, images, technology, description }: IProjectDa
       <div className="myProjectDescriptionHolder">
         <h4 className="myProjectTitle">{title}</h4>
         <div className="myProjectButtons">
-          <a target="blank" href={ links.live || links.sourceCode}>
+          <a target="_blank" rel="noopener noreferrer" href={ links.live || links.sourceCode}>
             <button className="mySeeLiveButton"><i className="fa fa-eye"></i> LIVE</button>
           </a>
-          <a target="blank" href={links.sourceCode}>
+          <a target="_blank" rel="noopener noreferrer" href={links.sourceCode}>
             <button className="mySeeSourceCodeButton"><i className="fab fa-github"></i> Source</button>
           </a>
         </div>

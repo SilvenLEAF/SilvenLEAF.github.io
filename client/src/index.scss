@@ -322,37 +322,7 @@ ul.sidenav {
 /* ------------------------------------
 .            BACK TO TOP BUTTON
 ------------------------------------ */
-#myBackToTopButton {
-  width: 70px;
-  height: 70px;
-  border-radius: 50%;
-  background-color: $themeColor;
 
-  display: none;
-  // display: flex;  it will become flex on scroll
-  justify-content: center;
-  align-items: center;
-
-  border: 7px solid $bodyBG;
-  color: #fff;
-  font-size: 200%;
-
-  position: fixed;
-  bottom: 40px;
-  right: 40px;
-  z-index: 1000;
-
-
-  @include mQ(800px){
-    width: 60px;
-    height: 60px;
-
-    font-size: 190%;
-
-    bottom: 70px;
-    right: 20px;
-  }
-}
 
 
 
@@ -548,3 +518,38 @@ input[type=text]:focus,  input[type=number]:focus,  input[type=email]:focus,  in
     background-color: color.adjust($blueColor, $lightness: -10%) !important;
   }
 }
+body { user-select: text; }
+.nav.nav-wrapper { border-bottom: 1px solid #f0e6e5; }
+.nav.nav-wrapper .brand-logo { font-size: 2rem; }
+#myHam { border: 0; background: transparent; color: #bd1d29; cursor: pointer; }
+a:focus-visible, button:focus-visible { outline: 3px solid #db4450; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+
+.falling-leaves { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 20; }
+.falling-leaf { position: absolute; left: var(--leaf-left); top: -30px; width: var(--leaf-size); color: #b63136; opacity: .22; animation: leaf-fall var(--leaf-duration) linear var(--leaf-delay) infinite; }
+.falling-leaf svg { display: block; width: 100%; height: auto; animation: leaf-tumble 6s ease-in-out infinite alternate; }
+@keyframes leaf-fall { from { transform: translate3d(0, -30px, 0); } to { transform: translate3d(var(--leaf-drift), calc(100vh + 60px), 0); } }
+@keyframes leaf-tumble { from { transform: rotate(-30deg) rotateY(0deg); } to { transform: rotate(100deg) rotateY(130deg); } }
+@media (max-width: 600px) { .falling-leaf:nth-child(even) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .falling-leaves { display: none; } }
+
+nav ul.PCNav li { height: 64px; }
+nav ul.PCNav li:not(.roadmap-nav-item) a { height: 64px; }
+nav ul.PCNav li.roadmap-nav-item { margin-left: 14px; }
+nav ul.PCNav li.roadmap-nav-item::after { display: none; }
+.nav.nav-wrapper ul.PCNav li a.roadmap-nav-link { height: 38px; padding: 0 13px 0 6px; line-height: normal; display: flex; align-items: center; gap: 8px; border: 1px solid #f0d4d2; border-radius: 30px; color: #982e32; background: #fff6f4; font-size: .75rem; font-weight: 700; transition: transform .2s, box-shadow .2s; }
+.nav.nav-wrapper ul.PCNav li a.roadmap-nav-link:hover { background: #fff0ee; box-shadow: 0 6px 18px rgba(154, 38, 44, .12); transform: translateY(-2px); }
+.roadmap-nav-icon { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #bd2834; color: white; }
+nav .roadmap-nav-icon i { height: auto; line-height: 1; font-size: .65rem; }
+.roadmap-nav-arrow { color: #bd2834; font-size: .8rem; }
+@media (prefers-reduced-motion: reduce) { .nav.nav-wrapper ul.PCNav li a.roadmap-nav-link { transition: none; } }
+
+#myHam { width: 44px; height: 44px; margin: 6px 0; padding: 0; display: inline-grid; place-items: center; border: 1px solid #efd9d6; border-radius: 14px; background: #fff8f6; color: #ad2933; box-shadow: 0 5px 15px rgba(143, 40, 44, .08); transition: transform .2s, box-shadow .2s, background-color .2s; }
+#myHam:hover, #myHam:focus { background: #fff0ec; color: #a31f2a; }
+#myHam:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(143, 40, 44, .15); }
+.menu-mark { width: 19px; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.menu-mark span { height: 2px; border-radius: 2px; background: currentColor; width: 100%; }
+.menu-mark span:nth-child(2) { width: 70%; }
+.menu-mark span:nth-child(3) { width: 85%; }
+@media (prefers-reduced-motion: reduce) { #myHam { transition: none; } #myHam:hover { transform: none; } }

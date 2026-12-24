@@ -1,0 +1,3096 @@
+{
+  "accessCode": "isekai",
+  "eyebrow": "A LETTER TO MY FUTURE SELF",
+  "title": "The road to tomorrow.",
+  "subtitle": "A place for the dreams I'm growing into, one small step at a time.",
+  "quote": "以梦为魂，与你相见——明日之我。",
+  "quoteTranslation": "With dreams as my soul, I journey to meet my tomorrow self.",
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "number": "01",
+      "title": "Primary Mastery",
+      "description": "Build deep interview and engineering fundamentals. Study DSA consistently while progressing through system design and distributed systems.",
+      "milestones": [
+        {
+          "title": "Data Structures & Algorithms",
+          "description": "Build interview-ready problem-solving skill through nine topic areas. Learn the pattern, practice varied problems, explain trade-offs, and revisit mistakes.",
+          "status": "planned",
+          "tag": "DSA",
+          "id": "dsa",
+          "checklist": [
+            {
+              "id": "arrays-strings",
+              "title": "Arrays & Strings",
+              "items": [
+                {
+                  "id": "prefix-sums-and-difference-arrays",
+                  "label": "Prefix sums and difference arrays",
+                  "done": false
+                },
+                {
+                  "id": "two-pointers-and-in-place-partitioning",
+                  "label": "Two pointers and in-place partitioning",
+                  "done": false
+                },
+                {
+                  "id": "sliding-window-fixed-and-variable-size",
+                  "label": "Sliding window: fixed and variable size",
+                  "done": false
+                },
+                {
+                  "id": "kadane-s-algorithm-and-subarrays",
+                  "label": "Kadane’s algorithm and subarrays",
+                  "done": false
+                },
+                {
+                  "id": "intervals-merge-insert-and-sweep-line",
+                  "label": "Intervals: merge, insert and sweep line",
+                  "done": false
+                },
+                {
+                  "id": "string-matching-and-frequency-counting",
+                  "label": "String matching and frequency counting",
+                  "done": false
+                },
+                {
+                  "id": "in-place-matrix-traversal-and-rotation",
+                  "label": "In-place matrix traversal and rotation",
+                  "done": false
+                },
+                {
+                  "id": "cyclic-placement-and-index-mapping",
+                  "label": "Cyclic placement and index mapping",
+                  "done": false
+                },
+                {
+                  "id": "sweep-line-for-overlapping-events",
+                  "label": "Sweep line for overlapping events",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "hashing",
+              "title": "Hashing",
+              "items": [
+                {
+                  "id": "hash-maps-and-sets-for-lookups",
+                  "label": "Hash maps and sets for lookups",
+                  "done": false
+                },
+                {
+                  "id": "frequency-maps-and-grouping",
+                  "label": "Frequency maps and grouping",
+                  "done": false
+                },
+                {
+                  "id": "complement-lookup-and-two-sum",
+                  "label": "Complement lookup and two-sum",
+                  "done": false
+                },
+                {
+                  "id": "prefix-sum-hashing",
+                  "label": "Prefix-sum hashing",
+                  "done": false
+                },
+                {
+                  "id": "counting-and-deduplication",
+                  "label": "Counting and deduplication",
+                  "done": false
+                },
+                {
+                  "id": "rolling-hash-concepts-and-collision-awareness",
+                  "label": "Rolling hash concepts and collision awareness",
+                  "done": false
+                },
+                {
+                  "id": "design-an-o-1-lookup-plus-insertion-deletion-data-structure",
+                  "label": "Design an O(1) lookup plus insertion/deletion data structure",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "linked-lists",
+              "title": "Linked Lists",
+              "items": [
+                {
+                  "id": "fast-and-slow-pointers",
+                  "label": "Fast and slow pointers",
+                  "done": false
+                },
+                {
+                  "id": "reverse-a-list-or-a-sublist",
+                  "label": "Reverse a list or a sublist",
+                  "done": false
+                },
+                {
+                  "id": "merge-lists-and-dummy-nodes",
+                  "label": "Merge lists and dummy nodes",
+                  "done": false
+                },
+                {
+                  "id": "cycle-detection-and-entry-point",
+                  "label": "Cycle detection and entry point",
+                  "done": false
+                },
+                {
+                  "id": "pointer-manipulation-and-intersection",
+                  "label": "Pointer manipulation and intersection",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "stacks-queues-heaps",
+              "title": "Stacks, Queues & Heaps",
+              "items": [
+                {
+                  "id": "monotonic-stack-and-next-greater-element",
+                  "label": "Monotonic stack and next greater element",
+                  "done": false
+                },
+                {
+                  "id": "stack-based-parsing-and-expression-evaluation",
+                  "label": "Stack-based parsing and expression evaluation",
+                  "done": false
+                },
+                {
+                  "id": "queue-deque-and-monotonic-queue",
+                  "label": "Queue, deque and monotonic queue",
+                  "done": false
+                },
+                {
+                  "id": "top-k-and-heap-selection",
+                  "label": "Top K and heap selection",
+                  "done": false
+                },
+                {
+                  "id": "two-heaps-for-streaming-median",
+                  "label": "Two heaps for streaming median",
+                  "done": false
+                },
+                {
+                  "id": "merge-k-sorted-lists",
+                  "label": "Merge K sorted lists",
+                  "done": false
+                },
+                {
+                  "id": "design-a-min-stack-and-queue-using-stacks",
+                  "label": "Design a min stack and queue using stacks",
+                  "done": false
+                },
+                {
+                  "id": "heap-scheduling-and-event-simulation",
+                  "label": "Heap scheduling and event simulation",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "binary-search-sorting",
+              "title": "Binary Search & Sorting",
+              "items": [
+                {
+                  "id": "binary-search-and-boundary-finding",
+                  "label": "Binary search and boundary finding",
+                  "done": false
+                },
+                {
+                  "id": "search-in-rotated-or-sorted-structures",
+                  "label": "Search in rotated or sorted structures",
+                  "done": false
+                },
+                {
+                  "id": "binary-search-on-the-answer",
+                  "label": "Binary search on the answer",
+                  "done": false
+                },
+                {
+                  "id": "merge-sort-and-inversion-counting",
+                  "label": "Merge sort and inversion counting",
+                  "done": false
+                },
+                {
+                  "id": "quickselect-and-partitioning",
+                  "label": "Quickselect and partitioning",
+                  "done": false
+                },
+                {
+                  "id": "binary-search-on-answer-feasibility-and-numerical-precision",
+                  "label": "Binary search on answer feasibility and numerical precision",
+                  "done": false
+                },
+                {
+                  "id": "bucket-and-counting-sort-when-constraints-allow",
+                  "label": "Bucket and counting sort when constraints allow",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "trees-tries",
+              "title": "Trees & Tries",
+              "items": [
+                {
+                  "id": "depth-first-traversals-and-recursion",
+                  "label": "Depth-first traversals and recursion",
+                  "done": false
+                },
+                {
+                  "id": "breadth-first-and-level-order-traversal",
+                  "label": "Breadth-first and level-order traversal",
+                  "done": false
+                },
+                {
+                  "id": "binary-search-trees-and-invariants",
+                  "label": "Binary search trees and invariants",
+                  "done": false
+                },
+                {
+                  "id": "tree-paths-diameter-and-lowest-common-ancestor",
+                  "label": "Tree paths, diameter and lowest common ancestor",
+                  "done": false
+                },
+                {
+                  "id": "trie-prefix-search-and-dictionary-problems",
+                  "label": "Trie prefix search and dictionary problems",
+                  "done": false
+                },
+                {
+                  "id": "tree-serialization-and-reconstruction",
+                  "label": "Tree serialization and reconstruction",
+                  "done": false
+                },
+                {
+                  "id": "tree-reconstruction-from-traversal-orders",
+                  "label": "Tree reconstruction from traversal orders",
+                  "done": false
+                },
+                {
+                  "id": "prefix-trees-with-backtracking-and-wildcard-matching",
+                  "label": "Prefix trees with backtracking and wildcard matching",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "graphs",
+              "title": "Graphs",
+              "items": [
+                {
+                  "id": "graph-representation-and-traversal-bfs-dfs",
+                  "label": "Graph representation and traversal: BFS / DFS",
+                  "done": false
+                },
+                {
+                  "id": "topological-sorting-and-dependency-ordering",
+                  "label": "Topological sorting and dependency ordering",
+                  "done": false
+                },
+                {
+                  "id": "union-find-and-connected-components",
+                  "label": "Union-find and connected components",
+                  "done": false
+                },
+                {
+                  "id": "shortest-paths-bfs-dijkstra-and-bellman-ford",
+                  "label": "Shortest paths: BFS, Dijkstra and Bellman–Ford",
+                  "done": false
+                },
+                {
+                  "id": "minimum-spanning-trees",
+                  "label": "Minimum spanning trees",
+                  "done": false
+                },
+                {
+                  "id": "grid-traversal-and-multi-source-bfs",
+                  "label": "Grid traversal and multi-source BFS",
+                  "done": false
+                },
+                {
+                  "id": "cycle-detection-in-directed-and-undirected-graphs",
+                  "label": "Cycle detection in directed and undirected graphs",
+                  "done": false
+                },
+                {
+                  "id": "weighted-shortest-paths-0-1-bfs-and-floyd-warshall",
+                  "label": "Weighted shortest paths: 0–1 BFS and Floyd–Warshall",
+                  "done": false
+                },
+                {
+                  "id": "bipartite-checking-and-graph-coloring-fundamentals",
+                  "label": "Bipartite checking and graph coloring fundamentals",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "backtracking-greedy",
+              "title": "Backtracking & Greedy",
+              "items": [
+                {
+                  "id": "subsets-and-combinations",
+                  "label": "Subsets and combinations",
+                  "done": false
+                },
+                {
+                  "id": "permutations-and-decision-trees",
+                  "label": "Permutations and decision trees",
+                  "done": false
+                },
+                {
+                  "id": "constraint-search-and-pruning",
+                  "label": "Constraint search and pruning",
+                  "done": false
+                },
+                {
+                  "id": "greedy-choice-and-exchange-arguments",
+                  "label": "Greedy choice and exchange arguments",
+                  "done": false
+                },
+                {
+                  "id": "interval-scheduling-and-selection",
+                  "label": "Interval scheduling and selection",
+                  "done": false
+                },
+                {
+                  "id": "branch-and-bound-and-duplicate-avoidance",
+                  "label": "Branch and bound and duplicate avoidance",
+                  "done": false
+                },
+                {
+                  "id": "prove-a-greedy-invariant-or-exchange-argument",
+                  "label": "Prove a greedy invariant or exchange argument",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "dynamic-programming-math",
+              "title": "Dynamic Programming & Math",
+              "items": [
+                {
+                  "id": "one-dimensional-and-two-dimensional-dp",
+                  "label": "One-dimensional and two-dimensional DP",
+                  "done": false
+                },
+                {
+                  "id": "knapsack-and-subset-sum-patterns",
+                  "label": "Knapsack and subset-sum patterns",
+                  "done": false
+                },
+                {
+                  "id": "sequence-dp-lis-and-lcs",
+                  "label": "Sequence DP: LIS and LCS",
+                  "done": false
+                },
+                {
+                  "id": "grid-and-path-dp",
+                  "label": "Grid and path DP",
+                  "done": false
+                },
+                {
+                  "id": "state-machine-and-interval-dp",
+                  "label": "State-machine and interval DP",
+                  "done": false
+                },
+                {
+                  "id": "bit-manipulation-number-theory-and-modular-arithmetic",
+                  "label": "Bit manipulation, number theory and modular arithmetic",
+                  "done": false
+                },
+                {
+                  "id": "analyze-time-and-space-complexity-practice-explaining-solutions",
+                  "label": "Analyze time and space complexity; practice explaining solutions",
+                  "done": false
+                },
+                {
+                  "id": "partition-unbounded-and-0-1-knapsack",
+                  "label": "Partition, unbounded and 0/1 knapsack",
+                  "done": false
+                },
+                {
+                  "id": "dp-on-trees-intervals-and-digit-states",
+                  "label": "DP on trees, intervals and digit states",
+                  "done": false
+                },
+                {
+                  "id": "bitmask-dp-and-subset-enumeration",
+                  "label": "Bitmask DP and subset enumeration",
+                  "done": false
+                },
+                {
+                  "id": "greatest-common-divisor-prime-sieve-and-combinatorics-basics",
+                  "label": "Greatest common divisor, prime sieve and combinatorics basics",
+                  "done": false
+                },
+                {
+                  "id": "advanced-optional-fenwick-trees-segment-trees-and-range-queries",
+                  "label": "Advanced optional: Fenwick trees, segment trees and range queries",
+                  "done": false
+                },
+                {
+                  "id": "advanced-optional-kmp-z-string-matching-and-suffix-structures",
+                  "label": "Advanced optional: KMP / Z string matching and suffix structures",
+                  "done": false
+                },
+                {
+                  "id": "practice-timed-interviews-communicate-invariants-and-revisit-mistakes",
+                  "label": "Practice timed interviews, communicate invariants and revisit mistakes",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "High-Level System Design",
+          "description": "Design scalable, reliable systems by making explicit choices about requirements, interfaces, data, failure modes and trade-offs.",
+          "status": "planned",
+          "tag": "ARCHITECTURE",
+          "id": "architecture",
+          "checklist": [
+            {
+              "id": "foundations",
+              "title": "Foundations",
+              "items": [
+                {
+                  "id": "requirements-constraints-and-capacity-estimates",
+                  "label": "Requirements, constraints and capacity estimates",
+                  "done": false
+                },
+                {
+                  "id": "api-contracts-data-models-and-system-boundaries",
+                  "label": "API contracts, data models and system boundaries",
+                  "done": false
+                },
+                {
+                  "id": "latency-throughput-availability-and-trade-offs",
+                  "label": "Latency, throughput, availability and trade-offs",
+                  "done": false
+                },
+                {
+                  "id": "define-functional-and-non-functional-requirements-and-scope",
+                  "label": "Define functional and non-functional requirements and scope",
+                  "done": false
+                },
+                {
+                  "id": "estimate-storage-throughput-latency-and-growth-with-justified-assumptions",
+                  "label": "Estimate storage, throughput, latency and growth with justified assumptions",
+                  "done": false
+                },
+                {
+                  "id": "compare-consistency-availability-durability-cost-and-operational-complexity",
+                  "label": "Compare consistency, availability, durability, cost and operational complexity",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "building-blocks",
+              "title": "Building blocks",
+              "items": [
+                {
+                  "id": "load-balancers-caches-and-cdns",
+                  "label": "Load balancers, caches and CDNs",
+                  "done": false
+                },
+                {
+                  "id": "sql-and-nosql-storage-choices",
+                  "label": "SQL and NoSQL storage choices",
+                  "done": false
+                },
+                {
+                  "id": "queues-streams-and-asynchronous-processing",
+                  "label": "Queues, streams and asynchronous processing",
+                  "done": false
+                },
+                {
+                  "id": "rate-limiting-idempotency-and-backpressure",
+                  "label": "Rate limiting, idempotency and backpressure",
+                  "done": false
+                },
+                {
+                  "id": "database-replication-partitioning-and-indexing",
+                  "label": "Database replication, partitioning and indexing",
+                  "done": false
+                },
+                {
+                  "id": "object-storage-search-pagination-and-real-time-communication",
+                  "label": "Object storage, search, pagination and real-time communication",
+                  "done": false
+                },
+                {
+                  "id": "caching-strategies-and-invalidation",
+                  "label": "Caching strategies and invalidation",
+                  "done": false
+                },
+                {
+                  "id": "reliability-patterns-redundancy-failover-circuit-breakers-and-retries",
+                  "label": "Reliability patterns: redundancy, failover, circuit breakers and retries",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "practice",
+              "title": "Practice",
+              "items": [
+                {
+                  "id": "design-a-url-shortener-and-rate-limiter",
+                  "label": "Design a URL shortener and rate limiter",
+                  "done": false
+                },
+                {
+                  "id": "design-a-feed-chat-or-notification-system",
+                  "label": "Design a feed, chat or notification system",
+                  "done": false
+                },
+                {
+                  "id": "review-failure-modes-observability-and-scaling-bottlenecks",
+                  "label": "Review failure modes, observability and scaling bottlenecks",
+                  "done": false
+                },
+                {
+                  "id": "design-file-storage-a-job-scheduler-and-a-payment-workflow",
+                  "label": "Design file storage, a job scheduler and a payment workflow",
+                  "done": false
+                },
+                {
+                  "id": "explain-capacity-bottlenecks-failure-recovery-and-observability-in-a-timed-mock-design",
+                  "label": "Explain capacity, bottlenecks, failure recovery and observability in a timed mock design",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "low-level-design",
+          "title": "Low-Level System Design",
+          "description": "Translate requirements into maintainable, testable code with clear responsibilities and pragmatic design patterns.",
+          "status": "planned",
+          "tag": "LOW-LEVEL DESIGN",
+          "checklist": [
+            {
+              "id": "model-design",
+              "title": "Model & Design",
+              "items": [
+                {
+                  "id": "clarify-requirements-use-cases-invariants-and-constraints",
+                  "label": "Clarify requirements, use cases, invariants and constraints",
+                  "done": false
+                },
+                {
+                  "id": "model-entities-relationships-state-transitions-and-error-cases",
+                  "label": "Model entities, relationships, state transitions and error cases",
+                  "done": false
+                },
+                {
+                  "id": "choose-interfaces-boundaries-and-composition-over-unnecessary-inheritance",
+                  "label": "Choose interfaces, boundaries and composition over unnecessary inheritance",
+                  "done": false
+                },
+                {
+                  "id": "apply-encapsulation-solid-and-dependency-inversion-pragmatically",
+                  "label": "Apply encapsulation, SOLID and dependency inversion pragmatically",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "patterns-quality",
+              "title": "Patterns & Quality",
+              "items": [
+                {
+                  "id": "use-strategy-factory-adapter-and-decorator-when-appropriate",
+                  "label": "Use strategy, factory, adapter and decorator when appropriate",
+                  "done": false
+                },
+                {
+                  "id": "use-observer-state-and-command-when-appropriate",
+                  "label": "Use observer, state and command when appropriate",
+                  "done": false
+                },
+                {
+                  "id": "design-extensible-apis-and-separate-domain-rules-from-infrastructure",
+                  "label": "Design extensible APIs and separate domain rules from infrastructure",
+                  "done": false
+                },
+                {
+                  "id": "handle-concurrency-idempotency-and-persistence-boundaries",
+                  "label": "Handle concurrency, idempotency and persistence boundaries",
+                  "done": false
+                },
+                {
+                  "id": "write-unit-and-integration-tests-around-behavior",
+                  "label": "Write unit and integration tests around behavior",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "hands-on-design",
+              "title": "Hands-on Design",
+              "items": [
+                {
+                  "id": "design-and-implement-a-parking-lot-or-vending-machine",
+                  "label": "Design and implement a parking lot or vending machine",
+                  "done": false
+                },
+                {
+                  "id": "design-a-reservation-system-with-concurrency-and-cancellation",
+                  "label": "Design a reservation system with concurrency and cancellation",
+                  "done": false
+                },
+                {
+                  "id": "design-a-notification-service-or-task-scheduler",
+                  "label": "Design a notification service or task scheduler",
+                  "done": false
+                },
+                {
+                  "id": "explain-design-decisions-and-refactor-after-review",
+                  "label": "Explain design decisions and refactor after review",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Distributed Systems",
+          "description": "Deeply understand replication, partitioning, consensus, consistency models, distributed transactions, fault tolerance and distributed communication.",
+          "status": "planned",
+          "tag": "DISTRIBUTED",
+          "id": "distributed",
+          "checklist": [
+            {
+              "id": "core-concepts",
+              "title": "Core concepts",
+              "items": [
+                {
+                  "id": "consistency-models-and-ordering",
+                  "label": "Consistency models and ordering",
+                  "done": false
+                },
+                {
+                  "id": "replication-quorum-reads-and-writes",
+                  "label": "Replication, quorum reads and writes",
+                  "done": false
+                },
+                {
+                  "id": "partitioning-sharding-and-rebalancing",
+                  "label": "Partitioning, sharding and rebalancing",
+                  "done": false
+                },
+                {
+                  "id": "network-partitions-failure-detection-and-timeouts",
+                  "label": "Network partitions, failure detection and timeouts",
+                  "done": false
+                },
+                {
+                  "id": "physical-and-logical-clocks-ordering-and-clock-skew",
+                  "label": "Physical and logical clocks, ordering and clock skew",
+                  "done": false
+                },
+                {
+                  "id": "durability-crash-recovery-write-ahead-logs-and-snapshots",
+                  "label": "Durability, crash recovery, write-ahead logs and snapshots",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "coordination",
+              "title": "Coordination",
+              "items": [
+                {
+                  "id": "consensus-concepts-and-leader-election",
+                  "label": "Consensus concepts and leader election",
+                  "done": false
+                },
+                {
+                  "id": "distributed-locks-and-fencing-tokens",
+                  "label": "Distributed locks and fencing tokens",
+                  "done": false
+                },
+                {
+                  "id": "idempotency-retries-and-delivery-semantics",
+                  "label": "Idempotency, retries and delivery semantics",
+                  "done": false
+                },
+                {
+                  "id": "distributed-transactions-sagas-and-outbox-pattern",
+                  "label": "Distributed transactions, sagas and outbox pattern",
+                  "done": false
+                },
+                {
+                  "id": "leases-split-brain-and-stale-leaders",
+                  "label": "Leases, split brain and stale leaders",
+                  "done": false
+                },
+                {
+                  "id": "backpressure-load-shedding-and-retry-storms",
+                  "label": "Backpressure, load shedding and retry storms",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "practice",
+              "title": "Practice",
+              "items": [
+                {
+                  "id": "design-for-partial-failure-and-recovery",
+                  "label": "Design for partial failure and recovery",
+                  "done": false
+                },
+                {
+                  "id": "compare-consistency-and-availability-trade-offs",
+                  "label": "Compare consistency and availability trade-offs",
+                  "done": false
+                },
+                {
+                  "id": "implement-a-resilient-asynchronous-workflow",
+                  "label": "Implement a resilient asynchronous workflow",
+                  "done": false
+                },
+                {
+                  "id": "implement-idempotent-consumers-with-retry-and-dead-letter-handling",
+                  "label": "Implement idempotent consumers with retry and dead-letter handling",
+                  "done": false
+                },
+                {
+                  "id": "study-a-replicated-log-or-consensus-implementation-and-document-assumptions",
+                  "label": "Study a replicated log or consensus implementation and document assumptions",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-02",
+      "number": "02",
+      "title": "Cloud & DevOps Journey",
+      "description": "Build practical delivery and operations skills; follow the Azure sequence, then Google Cloud. Verify official exam guides and dates before scheduling.",
+      "milestones": [
+        {
+          "title": "Cloud Engineering Foundations",
+          "description": "Master cloud computing, virtual machines, networking, storage, identity management, security, scalability and cloud architecture, primarily on Microsoft Azure.",
+          "status": "planned",
+          "tag": "CLOUD",
+          "id": "cloud",
+          "checklist": [
+            {
+              "id": "azure-foundations",
+              "title": "Azure foundations",
+              "items": [
+                {
+                  "id": "subscriptions-resource-groups-and-cost-management",
+                  "label": "Subscriptions, resource groups and cost management",
+                  "done": false
+                },
+                {
+                  "id": "azure-networking-vnets-subnets-dns-and-private-access",
+                  "label": "Azure networking: VNets, subnets, DNS and private access",
+                  "done": false
+                },
+                {
+                  "id": "microsoft-entra-id-rbac-and-managed-identities",
+                  "label": "Microsoft Entra ID, RBAC and managed identities",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "core-services",
+              "title": "Core services",
+              "items": [
+                {
+                  "id": "compute-vms-app-service-and-containers",
+                  "label": "Compute: VMs, App Service and containers",
+                  "done": false
+                },
+                {
+                  "id": "storage-accounts-databases-and-backups",
+                  "label": "Storage accounts, databases and backups",
+                  "done": false
+                },
+                {
+                  "id": "monitor-logging-and-alerting",
+                  "label": "Monitor, logging and alerting",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "architecture-practice",
+              "title": "Architecture practice",
+              "items": [
+                {
+                  "id": "design-for-reliability-scaling-and-disaster-recovery",
+                  "label": "Design for reliability, scaling and disaster recovery",
+                  "done": false
+                },
+                {
+                  "id": "deploy-an-app-with-least-privilege-access",
+                  "label": "Deploy an app with least-privilege access",
+                  "done": false
+                },
+                {
+                  "id": "review-security-and-cost-with-azure-well-architected-guidance",
+                  "label": "Review security and cost with Azure Well-Architected guidance",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "hands-on-milestone",
+              "title": "Hands-on milestone",
+              "items": [
+                {
+                  "id": "deploy-a-small-service-with-networking-identity-monitoring-and-a-cost-budget",
+                  "label": "Deploy a small service with networking, identity, monitoring and a cost budget",
+                  "done": false
+                },
+                {
+                  "id": "document-a-recovery-procedure-and-test-a-restore",
+                  "label": "Document a recovery procedure and test a restore",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "DevOps Engineering",
+          "description": "Master CI/CD, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Azure DevOps, infrastructure as code and deployment strategies.",
+          "status": "planned",
+          "tag": "DEVOPS",
+          "id": "devops",
+          "checklist": [
+            {
+              "id": "delivery",
+              "title": "Delivery",
+              "items": [
+                {
+                  "id": "git-workflows-and-pull-request-automation",
+                  "label": "Git workflows and pull request automation",
+                  "done": false
+                },
+                {
+                  "id": "ci-pipelines-automated-tests-and-artifact-management",
+                  "label": "CI pipelines, automated tests and artifact management",
+                  "done": false
+                },
+                {
+                  "id": "cd-pipelines-approvals-and-rollback-strategies",
+                  "label": "CD pipelines, approvals and rollback strategies",
+                  "done": false
+                },
+                {
+                  "id": "github-actions-and-azure-devops-pipelines",
+                  "label": "GitHub Actions and Azure DevOps pipelines",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "infrastructure",
+              "title": "Infrastructure",
+              "items": [
+                {
+                  "id": "docker-images-and-container-registries",
+                  "label": "Docker images and container registries",
+                  "done": false
+                },
+                {
+                  "id": "kubernetes-deployments-services-and-configuration",
+                  "label": "Kubernetes deployments, services and configuration",
+                  "done": false
+                },
+                {
+                  "id": "terraform-state-modules-and-environments",
+                  "label": "Terraform state, modules and environments",
+                  "done": false
+                },
+                {
+                  "id": "ansible-playbooks-and-configuration-management",
+                  "label": "Ansible playbooks and configuration management",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "operations",
+              "title": "Operations",
+              "items": [
+                {
+                  "id": "secrets-management-and-supply-chain-checks",
+                  "label": "Secrets management and supply-chain checks",
+                  "done": false
+                },
+                {
+                  "id": "blue-green-and-canary-deployment-practice",
+                  "label": "Blue-green and canary deployment practice",
+                  "done": false
+                },
+                {
+                  "id": "monitoring-incident-response-and-recovery",
+                  "label": "Monitoring, incident response and recovery",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "hands-on-milestone",
+              "title": "Hands-on milestone",
+              "items": [
+                {
+                  "id": "build-a-ci-cd-pipeline-with-tests-artifact-provenance-and-rollback",
+                  "label": "Build a CI/CD pipeline with tests, artifact provenance and rollback",
+                  "done": false
+                },
+                {
+                  "id": "deploy-infrastructure-as-code-to-a-non-production-environment",
+                  "label": "Deploy infrastructure as code to a non-production environment",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "az-900",
+          "title": "01 · AZ-900 — Azure Fundamentals",
+          "description": "Build cloud vocabulary and practical Azure awareness; the exam is optional if fundamentals are already strong.",
+          "status": "planned",
+          "tag": "AZ-900",
+          "checklist": [
+            {
+              "id": "core-knowledge",
+              "title": "Core knowledge",
+              "items": [
+                {
+                  "id": "cloud-models-shared-responsibility-and-pricing-basics",
+                  "label": "Cloud models, shared responsibility and pricing basics",
+                  "done": false
+                },
+                {
+                  "id": "azure-regions-availability-zones-and-resource-hierarchy",
+                  "label": "Azure regions, availability zones and resource hierarchy",
+                  "done": false
+                },
+                {
+                  "id": "compute-networking-storage-identity-and-governance-basics",
+                  "label": "Compute, networking, storage, identity and governance basics",
+                  "done": false
+                },
+                {
+                  "id": "practice-a-small-azure-deployment-and-remove-resources-afterward",
+                  "label": "Practice a small Azure deployment and remove resources afterward",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "review-the-current-official-az-900-guide-and-practice-assessment",
+                  "label": "Review the current official AZ-900 guide and practice assessment",
+                  "done": false
+                },
+                {
+                  "id": "optionally-schedule-and-pass-az-900",
+                  "label": "Optionally schedule and pass AZ-900",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "az-104",
+          "title": "02 · AZ-104 — Azure Administrator",
+          "description": "Develop hands-on administration skills and the prerequisite for Azure Solutions Architect Expert.",
+          "status": "planned",
+          "tag": "AZ-104",
+          "checklist": [
+            {
+              "id": "identity-governance",
+              "title": "Identity & Governance",
+              "items": [
+                {
+                  "id": "manage-microsoft-entra-id-identities-rbac-policies-and-subscriptions",
+                  "label": "Manage Microsoft Entra ID identities, RBAC, policies and subscriptions",
+                  "done": false
+                },
+                {
+                  "id": "practice-resource-groups-tags-cost-controls-and-least-privilege",
+                  "label": "Practice resource groups, tags, cost controls and least privilege",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "core-infrastructure",
+              "title": "Core Infrastructure",
+              "items": [
+                {
+                  "id": "deploy-and-manage-compute-storage-and-virtual-networks",
+                  "label": "Deploy and manage compute, storage and virtual networks",
+                  "done": false
+                },
+                {
+                  "id": "configure-dns-connectivity-network-security-and-load-balancing",
+                  "label": "Configure DNS, connectivity, network security and load balancing",
+                  "done": false
+                },
+                {
+                  "id": "monitor-resources-and-perform-backup-and-recovery-exercises",
+                  "label": "Monitor resources and perform backup and recovery exercises",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "review-current-az-104-objectives-and-complete-hands-on-labs",
+                  "label": "Review current AZ-104 objectives and complete hands-on labs",
+                  "done": false
+                },
+                {
+                  "id": "pass-az-104-and-earn-azure-administrator-associate",
+                  "label": "Pass AZ-104 and earn Azure Administrator Associate",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "az-401",
+          "title": "03 · AZ-401 — Agentic DevOps",
+          "description": "Build secure delivery workflows and apply AI-assisted practices after establishing solid DevOps fundamentals.",
+          "status": "planned",
+          "tag": "AZ-401",
+          "checklist": [
+            {
+              "id": "engineering-practice",
+              "title": "Engineering practice",
+              "items": [
+                {
+                  "id": "build-reusable-ci-cd-in-github-actions-and-azure-devops",
+                  "label": "Build reusable CI/CD in GitHub Actions and Azure DevOps",
+                  "done": false
+                },
+                {
+                  "id": "implement-test-gates-artifact-management-secrets-and-deployment-approvals",
+                  "label": "Implement test gates, artifact management, secrets and deployment approvals",
+                  "done": false
+                },
+                {
+                  "id": "practice-infrastructure-as-code-progressive-delivery-and-rollback",
+                  "label": "Practice infrastructure as code, progressive delivery and rollback",
+                  "done": false
+                },
+                {
+                  "id": "use-ai-assisted-tooling-responsibly-with-human-review-and-evaluation",
+                  "label": "Use AI-assisted tooling responsibly with human review and evaluation",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "check-the-latest-az-401-guide-availability-and-beta-status",
+                  "label": "Review the latest AZ-401 exam guide and objectives",
+                  "done": false
+                },
+                {
+                  "id": "complete-exam-aligned-labs-and-practice-assessments-when-available",
+                  "label": "Complete exam-aligned labs and practice assessments when available",
+                  "done": false
+                },
+                {
+                  "id": "schedule-and-pass-az-401-when-ready",
+                  "label": "Schedule and pass AZ-401 when ready",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ai-200",
+          "title": "04 · AI-200 — Azure AI Cloud Developer",
+          "description": "Develop and operate AI-enabled applications on Azure with a backend and production focus.",
+          "status": "planned",
+          "tag": "AI-200",
+          "checklist": [
+            {
+              "id": "implementation",
+              "title": "Implementation",
+              "items": [
+                {
+                  "id": "use-python-and-azure-sdks-for-application-integration",
+                  "label": "Use Python and Azure SDKs for application integration",
+                  "done": false
+                },
+                {
+                  "id": "build-containerized-ai-applications-and-use-azure-data-services",
+                  "label": "Build containerized AI applications and use Azure data services",
+                  "done": false
+                },
+                {
+                  "id": "apply-retrieval-embeddings-and-suitable-data-storage",
+                  "label": "Apply retrieval, embeddings and suitable data storage",
+                  "done": false
+                },
+                {
+                  "id": "secure-monitor-and-troubleshoot-ai-workloads",
+                  "label": "Secure, monitor and troubleshoot AI workloads",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "review-the-current-ai-200-study-guide-and-skills-measured",
+                  "label": "Review the current AI-200 study guide and skills measured",
+                  "done": false
+                },
+                {
+                  "id": "build-an-end-to-end-azure-ai-application-and-evaluate-it",
+                  "label": "Build an end-to-end Azure AI application and evaluate it",
+                  "done": false
+                },
+                {
+                  "id": "schedule-and-pass-ai-200-when-ready",
+                  "label": "Schedule and pass AI-200 when ready",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "az-305",
+          "title": "05 · AZ-305 — Azure Solutions Architect",
+          "description": "Design Azure solutions across identity, governance, infrastructure, data and business continuity.",
+          "status": "planned",
+          "tag": "AZ-305",
+          "checklist": [
+            {
+              "id": "architecture",
+              "title": "Architecture",
+              "items": [
+                {
+                  "id": "design-identity-governance-and-monitoring-solutions",
+                  "label": "Design identity, governance and monitoring solutions",
+                  "done": false
+                },
+                {
+                  "id": "design-compute-networking-integration-and-data-storage",
+                  "label": "Design compute, networking, integration and data storage",
+                  "done": false
+                },
+                {
+                  "id": "design-resilience-backup-disaster-recovery-and-cost-controls",
+                  "label": "Design resilience, backup, disaster recovery and cost controls",
+                  "done": false
+                },
+                {
+                  "id": "document-trade-offs-using-the-azure-well-architected-framework",
+                  "label": "Document trade-offs using the Azure Well-Architected Framework",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "maintain-azure-administrator-associate-as-the-certification-prerequisite",
+                  "label": "Maintain Azure Administrator Associate as the certification prerequisite",
+                  "done": false
+                },
+                {
+                  "id": "review-the-current-az-305-study-guide-and-practice-case-studies",
+                  "label": "Review the current AZ-305 study guide and practice case studies",
+                  "done": false
+                },
+                {
+                  "id": "schedule-and-pass-az-305-when-ready",
+                  "label": "Schedule and pass AZ-305 when ready",
+                  "done": false
+                }
+              ]
+            }
+          ],
+          "note": "Azure Administrator Associate is required to earn Azure Solutions Architect Expert.",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/"
+        },
+        {
+          "id": "gcp-ace",
+          "title": "06 · Google Cloud Associate Cloud Engineer",
+          "description": "Establish hands-on Google Cloud administration and operations skills.",
+          "status": "planned",
+          "tag": "GCP ACE",
+          "checklist": [
+            {
+              "id": "core-skills",
+              "title": "Core skills",
+              "items": [
+                {
+                  "id": "set-up-projects-billing-iam-and-resource-hierarchy",
+                  "label": "Set up projects, billing, IAM and resource hierarchy",
+                  "done": false
+                },
+                {
+                  "id": "deploy-and-operate-compute-networking-storage-and-managed-services",
+                  "label": "Deploy and operate compute, networking, storage and managed services",
+                  "done": false
+                },
+                {
+                  "id": "use-observability-tools-and-configure-access-securely",
+                  "label": "Use observability tools and configure access securely",
+                  "done": false
+                },
+                {
+                  "id": "provision-a-small-environment-with-infrastructure-as-code",
+                  "label": "Provision a small environment with infrastructure as code",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "review-the-current-ace-exam-guide-and-recommended-experience",
+                  "label": "Review the current ACE exam guide and recommended experience",
+                  "done": false
+                },
+                {
+                  "id": "complete-practical-labs-and-pass-ace-when-ready",
+                  "label": "Complete practical labs and pass ACE when ready",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gcp-devops",
+          "title": "07 · Google Cloud Professional Cloud DevOps Engineer",
+          "description": "Build reliable delivery and production operations using Google Cloud and SRE practices.",
+          "status": "planned",
+          "tag": "GCP DEVOPS",
+          "checklist": [
+            {
+              "id": "production-engineering",
+              "title": "Production engineering",
+              "items": [
+                {
+                  "id": "apply-slos-error-budgets-and-incident-response",
+                  "label": "Apply SLOs, error budgets and incident response",
+                  "done": false
+                },
+                {
+                  "id": "build-and-maintain-ci-cd-and-infrastructure-automation",
+                  "label": "Build and maintain CI/CD and infrastructure automation",
+                  "done": false
+                },
+                {
+                  "id": "implement-monitoring-logging-tracing-and-alerting",
+                  "label": "Implement monitoring, logging, tracing and alerting",
+                  "done": false
+                },
+                {
+                  "id": "improve-reliability-performance-and-cost-with-production-exercises",
+                  "label": "Improve reliability, performance and cost with production exercises",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "review-the-current-exam-guide-and-recommended-production-experience",
+                  "label": "Review the current exam guide and recommended production experience",
+                  "done": false
+                },
+                {
+                  "id": "build-a-google-cloud-delivery-and-observability-project",
+                  "label": "Build a Google Cloud delivery and observability project",
+                  "done": false
+                },
+                {
+                  "id": "schedule-and-pass-the-professional-cloud-devops-engineer-exam-when-ready",
+                  "label": "Schedule and pass the Professional Cloud DevOps Engineer exam when ready",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gcp-architect",
+          "title": "08 · Google Cloud Professional Cloud Architect",
+          "description": "Design secure, resilient and cost-conscious solutions around business requirements.",
+          "status": "planned",
+          "tag": "GCP ARCHITECT",
+          "checklist": [
+            {
+              "id": "architecture-practice",
+              "title": "Architecture practice",
+              "items": [
+                {
+                  "id": "design-compute-network-storage-and-data-solutions",
+                  "label": "Design compute, network, storage and data solutions",
+                  "done": false
+                },
+                {
+                  "id": "compare-availability-security-compliance-and-cost-trade-offs",
+                  "label": "Compare availability, security, compliance and cost trade-offs",
+                  "done": false
+                },
+                {
+                  "id": "practice-google-cloud-architecture-case-studies",
+                  "label": "Practice Google Cloud architecture case studies",
+                  "done": false
+                },
+                {
+                  "id": "plan-migration-business-continuity-and-operational-excellence",
+                  "label": "Plan migration, business continuity and operational excellence",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "exam-milestone",
+              "title": "Exam milestone",
+              "items": [
+                {
+                  "id": "review-the-current-exam-guide-and-recommended-experience",
+                  "label": "Review the current exam guide and recommended experience",
+                  "done": false
+                },
+                {
+                  "id": "complete-architecture-case-studies-and-hands-on-validation",
+                  "label": "Complete architecture case studies and hands-on validation",
+                  "done": false
+                },
+                {
+                  "id": "schedule-and-pass-the-professional-cloud-architect-exam-when-ready",
+                  "label": "Schedule and pass the Professional Cloud Architect exam when ready",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-03",
+      "number": "03",
+      "title": "Engineering Arsenal",
+      "description": "Build strong operating-system, security and software craftsmanship foundations. Practice each skill on real, authorized systems.",
+      "milestones": [
+        {
+          "title": "Linux Terminal Master",
+          "description": "Develop real command-line fluency through individually trackable commands, practical combinations, and production troubleshooting. Learn core tools first, then advanced diagnostics.",
+          "status": "planned",
+          "tag": "LINUX",
+          "id": "linux",
+          "checklist": [
+            {
+              "id": "navigation-text",
+              "title": "Navigation & text",
+              "items": [
+                {
+                  "id": "ls-find-less-and-tail",
+                  "label": "ls, find, less and tail",
+                  "done": false
+                },
+                {
+                  "id": "grep-sed-awk-cut-sort-and-uniq",
+                  "label": "grep, sed, awk, cut, sort and uniq",
+                  "done": false
+                },
+                {
+                  "id": "xargs-quoting-pipes-and-redirection",
+                  "label": "xargs, quoting, pipes and redirection",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "systems-permissions",
+              "title": "Systems & permissions",
+              "items": [
+                {
+                  "id": "chmod-chown-ps-top-and-kill",
+                  "label": "chmod, chown, ps, top and kill",
+                  "done": false
+                },
+                {
+                  "id": "df-du-and-free",
+                  "label": "df, du and free",
+                  "done": false
+                },
+                {
+                  "id": "journalctl-and-system-logs",
+                  "label": "journalctl and system logs",
+                  "done": false
+                },
+                {
+                  "id": "inspect-open-files-and-processes-with-lsof-and-proc",
+                  "label": "Inspect open files and processes with lsof and /proc",
+                  "done": false
+                },
+                {
+                  "id": "manage-systemd-services-timers-and-resource-limits",
+                  "label": "Manage systemd services, timers and resource limits",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "networking-files",
+              "title": "Networking & files",
+              "items": [
+                {
+                  "id": "curl-ssh-and-ss",
+                  "label": "curl, ssh and ss",
+                  "done": false
+                },
+                {
+                  "id": "tar-and-rsync",
+                  "label": "tar and rsync",
+                  "done": false
+                },
+                {
+                  "id": "combine-commands-into-repeatable-troubleshooting-workflows",
+                  "label": "Combine commands into repeatable troubleshooting workflows",
+                  "done": false
+                },
+                {
+                  "id": "inspect-ip-addresses-and-routes-with-ip",
+                  "label": "Inspect IP addresses and routes with ip",
+                  "done": false
+                },
+                {
+                  "id": "trace-system-calls-with-strace-and-analyze-resource-bottlenecks",
+                  "label": "Trace system calls with strace and analyze resource bottlenecks",
+                  "done": false
+                },
+                {
+                  "id": "practice-safe-shell-quoting-exit-codes-and-defensive-scripts",
+                  "label": "Practice safe shell quoting, exit codes and defensive scripts",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "command-mastery-navigation-files",
+              "title": "Command mastery · Navigation & files",
+              "items": [
+                {
+                  "id": "pwd",
+                  "label": "pwd — Print the current working directory",
+                  "done": false
+                },
+                {
+                  "id": "ls",
+                  "label": "ls — List files with useful metadata and sorting",
+                  "done": false
+                },
+                {
+                  "id": "cd",
+                  "label": "cd — Navigate directories and understand relative paths",
+                  "done": false
+                },
+                {
+                  "id": "find",
+                  "label": "find — Find files by name, type, age and size",
+                  "done": false
+                },
+                {
+                  "id": "stat",
+                  "label": "stat — Inspect file metadata and timestamps",
+                  "done": false
+                },
+                {
+                  "id": "file",
+                  "label": "file — Identify file types",
+                  "done": false
+                },
+                {
+                  "id": "cp",
+                  "label": "cp — Copy files and directories safely",
+                  "done": false
+                },
+                {
+                  "id": "mv",
+                  "label": "mv — Move and rename files safely",
+                  "done": false
+                },
+                {
+                  "id": "mkdir",
+                  "label": "mkdir — Create directory structures",
+                  "done": false
+                },
+                {
+                  "id": "ln",
+                  "label": "ln — Create and inspect hard and symbolic links",
+                  "done": false
+                },
+                {
+                  "id": "readlink",
+                  "label": "readlink — Resolve symbolic links and paths",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "command-mastery-text-pipelines",
+              "title": "Command mastery · Text & pipelines",
+              "items": [
+                {
+                  "id": "cat",
+                  "label": "cat — Read and combine files",
+                  "done": false
+                },
+                {
+                  "id": "less",
+                  "label": "less — Navigate large files interactively",
+                  "done": false
+                },
+                {
+                  "id": "head",
+                  "label": "head — Inspect the beginning of a file",
+                  "done": false
+                },
+                {
+                  "id": "tail",
+                  "label": "tail — Inspect file endings and follow logs",
+                  "done": false
+                },
+                {
+                  "id": "grep",
+                  "label": "grep — Search text with regular expressions",
+                  "done": false
+                },
+                {
+                  "id": "sed",
+                  "label": "sed — Transform text and selectively print lines",
+                  "done": false
+                },
+                {
+                  "id": "awk",
+                  "label": "awk — Process fields and produce structured output",
+                  "done": false
+                },
+                {
+                  "id": "cut",
+                  "label": "cut — Extract delimited columns",
+                  "done": false
+                },
+                {
+                  "id": "sort",
+                  "label": "sort — Sort text and numeric data",
+                  "done": false
+                },
+                {
+                  "id": "uniq",
+                  "label": "uniq — Count and remove adjacent duplicates",
+                  "done": false
+                },
+                {
+                  "id": "tr",
+                  "label": "tr — Translate or delete characters",
+                  "done": false
+                },
+                {
+                  "id": "wc",
+                  "label": "wc — Count lines, words and bytes",
+                  "done": false
+                },
+                {
+                  "id": "xargs",
+                  "label": "xargs — Build commands safely from input",
+                  "done": false
+                },
+                {
+                  "id": "tee",
+                  "label": "tee — Write pipeline output to a file and the terminal",
+                  "done": false
+                },
+                {
+                  "id": "jq",
+                  "label": "jq — Query and transform JSON",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "command-mastery-permissions-processes",
+              "title": "Command mastery · Permissions & processes",
+              "items": [
+                {
+                  "id": "chmod",
+                  "label": "chmod — Manage file permissions",
+                  "done": false
+                },
+                {
+                  "id": "chown",
+                  "label": "chown — Change file owners and groups",
+                  "done": false
+                },
+                {
+                  "id": "id",
+                  "label": "id — Inspect user and group identities",
+                  "done": false
+                },
+                {
+                  "id": "sudo",
+                  "label": "sudo — Run authorized commands with elevated privileges",
+                  "done": false
+                },
+                {
+                  "id": "ps",
+                  "label": "ps — Inspect processes and command lines",
+                  "done": false
+                },
+                {
+                  "id": "top",
+                  "label": "top — Monitor CPU, memory and processes",
+                  "done": false
+                },
+                {
+                  "id": "pgrep",
+                  "label": "pgrep — Find processes by name or attributes",
+                  "done": false
+                },
+                {
+                  "id": "kill",
+                  "label": "kill — Send signals and stop processes safely",
+                  "done": false
+                },
+                {
+                  "id": "jobs",
+                  "label": "jobs — Inspect shell background jobs",
+                  "done": false
+                },
+                {
+                  "id": "systemctl",
+                  "label": "systemctl — Inspect and manage systemd services",
+                  "done": false
+                },
+                {
+                  "id": "journalctl",
+                  "label": "journalctl — Investigate systemd logs and service failures",
+                  "done": false
+                },
+                {
+                  "id": "lsof",
+                  "label": "lsof — Identify open files and listening processes",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "command-mastery-storage-archives",
+              "title": "Command mastery · Storage & archives",
+              "items": [
+                {
+                  "id": "df",
+                  "label": "df — Inspect filesystem capacity",
+                  "done": false
+                },
+                {
+                  "id": "du",
+                  "label": "du — Measure directory and file sizes",
+                  "done": false
+                },
+                {
+                  "id": "free",
+                  "label": "free — Inspect memory and swap usage",
+                  "done": false
+                },
+                {
+                  "id": "lsblk",
+                  "label": "lsblk — Inspect block devices and partitions",
+                  "done": false
+                },
+                {
+                  "id": "mount",
+                  "label": "mount — Inspect and manage mounted filesystems",
+                  "done": false
+                },
+                {
+                  "id": "tar",
+                  "label": "tar — Create and extract archives",
+                  "done": false
+                },
+                {
+                  "id": "gzip",
+                  "label": "gzip — Compress and decompress files",
+                  "done": false
+                },
+                {
+                  "id": "rsync",
+                  "label": "rsync — Synchronize and transfer files safely",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "command-mastery-network-remote-access",
+              "title": "Command mastery · Network & remote access",
+              "items": [
+                {
+                  "id": "curl",
+                  "label": "curl — Inspect HTTP requests, responses and timing",
+                  "done": false
+                },
+                {
+                  "id": "wget",
+                  "label": "wget — Download files and inspect transfer behavior",
+                  "done": false
+                },
+                {
+                  "id": "ssh",
+                  "label": "ssh — Connect securely and manage remote sessions",
+                  "done": false
+                },
+                {
+                  "id": "scp",
+                  "label": "scp — Copy files over SSH",
+                  "done": false
+                },
+                {
+                  "id": "ss",
+                  "label": "ss — Inspect sockets, ports and connections",
+                  "done": false
+                },
+                {
+                  "id": "ip",
+                  "label": "ip — Inspect addresses, links and routes",
+                  "done": false
+                },
+                {
+                  "id": "dig",
+                  "label": "dig — Query DNS records and diagnose resolution",
+                  "done": false
+                },
+                {
+                  "id": "ping",
+                  "label": "ping — Check network reachability and latency",
+                  "done": false
+                },
+                {
+                  "id": "traceroute",
+                  "label": "traceroute — Inspect network paths and routing",
+                  "done": false
+                },
+                {
+                  "id": "nc",
+                  "label": "nc — Test TCP and UDP connectivity",
+                  "done": false
+                },
+                {
+                  "id": "tcpdump",
+                  "label": "tcpdump — Capture and inspect network packets in authorized environments",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "command-mastery-debugging-automation",
+              "title": "Command mastery · Debugging & automation",
+              "items": [
+                {
+                  "id": "env",
+                  "label": "env — Inspect and set process environments",
+                  "done": false
+                },
+                {
+                  "id": "which",
+                  "label": "which — Locate commands on the execution path",
+                  "done": false
+                },
+                {
+                  "id": "man",
+                  "label": "man — Read command documentation and options",
+                  "done": false
+                },
+                {
+                  "id": "diff",
+                  "label": "diff — Compare files and directories",
+                  "done": false
+                },
+                {
+                  "id": "watch",
+                  "label": "watch — Repeat a command and observe changes",
+                  "done": false
+                },
+                {
+                  "id": "time",
+                  "label": "time — Measure execution time",
+                  "done": false
+                },
+                {
+                  "id": "timeout",
+                  "label": "timeout — Limit command execution time",
+                  "done": false
+                },
+                {
+                  "id": "strace",
+                  "label": "strace — Inspect system calls in a controlled environment",
+                  "done": false
+                },
+                {
+                  "id": "crontab",
+                  "label": "crontab — Schedule and inspect recurring tasks",
+                  "done": false
+                },
+                {
+                  "id": "bash",
+                  "label": "bash — Write safe scripts with exit codes, traps and quoting",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Security Specialist",
+          "description": "Master practical application security, vulnerability assessment, secret detection, dependency auditing, static analysis and software supply chain security using Gitleaks, Semgrep, SonarQube, Trivy, OWASP ZAP, Burp Suite, Nmap, Snyk, npm audit and OSV-Scanner.",
+          "status": "planned",
+          "tag": "SECURITY",
+          "id": "security",
+          "checklist": [
+            {
+              "id": "application-security",
+              "title": "Application security",
+              "items": [
+                {
+                  "id": "threat-modeling-and-trust-boundaries",
+                  "label": "Threat modeling and trust boundaries",
+                  "done": false
+                },
+                {
+                  "id": "owasp-top-10-and-secure-input-handling",
+                  "label": "OWASP Top 10 and secure input handling",
+                  "done": false
+                },
+                {
+                  "id": "authentication-authorization-and-session-security",
+                  "label": "Authentication, authorization and session security",
+                  "done": false
+                },
+                {
+                  "id": "secrets-management-and-least-privilege",
+                  "label": "Secrets management and least privilege",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "tools-workflows",
+              "title": "Tools & workflows",
+              "items": [
+                {
+                  "id": "scan-secrets-with-gitleaks-and-dependencies-with-npm-audit-snyk-or-osv-scanner",
+                  "label": "Scan secrets with Gitleaks and dependencies with npm audit, Snyk or OSV-Scanner",
+                  "done": false
+                },
+                {
+                  "id": "use-semgrep-or-sonarqube-for-static-analysis",
+                  "label": "Use Semgrep or SonarQube for static analysis",
+                  "done": false
+                },
+                {
+                  "id": "scan-containers-with-trivy",
+                  "label": "Scan containers with Trivy",
+                  "done": false
+                },
+                {
+                  "id": "use-owasp-zap-or-burp-suite-against-authorized-test-environments",
+                  "label": "Use OWASP ZAP or Burp Suite against authorized test environments",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "practice",
+              "title": "Practice",
+              "items": [
+                {
+                  "id": "build-a-remediation-and-verification-workflow",
+                  "label": "Build a remediation and verification workflow",
+                  "done": false
+                },
+                {
+                  "id": "secure-ci-cd-and-software-supply-chains",
+                  "label": "Secure CI/CD and software supply chains",
+                  "done": false
+                },
+                {
+                  "id": "document-findings-and-validate-fixes",
+                  "label": "Document findings and validate fixes",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "practical-proof",
+              "title": "Practical proof",
+              "items": [
+                {
+                  "id": "threat-model-a-service-and-document-trust-boundaries",
+                  "label": "Threat-model a service and document trust boundaries",
+                  "done": false
+                },
+                {
+                  "id": "use-scanning-results-to-fix-and-verify-an-actual-issue-in-an-authorized-lab",
+                  "label": "Use scanning results to fix and verify an actual issue in an authorized lab",
+                  "done": false
+                },
+                {
+                  "id": "document-findings-severity-rationale-and-remediation",
+                  "label": "Document findings, severity rationale and remediation",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Networking Specialist",
+          "description": "Master TCP/IP, DNS, HTTP, HTTPS, TLS, routing, subnets, firewalls, proxies, VPNs, SSH tunneling and network troubleshooting using dig, ping, traceroute, nc, tcpdump, Nmap, Wireshark and curl.",
+          "status": "planned",
+          "tag": "NETWORKING",
+          "id": "networking",
+          "checklist": [
+            {
+              "id": "fundamentals",
+              "title": "Fundamentals",
+              "items": [
+                {
+                  "id": "tcp-ip-ports-routing-and-subnetting",
+                  "label": "TCP/IP, ports, routing and subnetting",
+                  "done": false
+                },
+                {
+                  "id": "dns-resolution-and-http-request-lifecycle",
+                  "label": "DNS resolution and HTTP request lifecycle",
+                  "done": false
+                },
+                {
+                  "id": "tls-concepts-certificates-and-https",
+                  "label": "TLS concepts, certificates and HTTPS",
+                  "done": false
+                },
+                {
+                  "id": "proxies-firewalls-and-vpns",
+                  "label": "Proxies, firewalls and VPNs",
+                  "done": false
+                },
+                {
+                  "id": "tcp-connection-establishment-teardown-and-retransmissions",
+                  "label": "TCP connection establishment, teardown and retransmissions",
+                  "done": false
+                },
+                {
+                  "id": "nat-dhcp-and-troubleshooting-routing-paths",
+                  "label": "NAT, DHCP and troubleshooting routing paths",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "troubleshooting",
+              "title": "Troubleshooting",
+              "items": [
+                {
+                  "id": "dig-ping-traceroute-and-curl",
+                  "label": "dig, ping, traceroute and curl",
+                  "done": false
+                },
+                {
+                  "id": "ss-nc-and-tcp-connection-inspection",
+                  "label": "ss, nc and TCP connection inspection",
+                  "done": false
+                },
+                {
+                  "id": "tcpdump-and-wireshark-packet-analysis",
+                  "label": "tcpdump and Wireshark packet analysis",
+                  "done": false
+                },
+                {
+                  "id": "ssh-tunneling-and-network-diagnosis",
+                  "label": "SSH tunneling and network diagnosis",
+                  "done": false
+                },
+                {
+                  "id": "capture-and-explain-a-dns-lookup-and-https-request-with-packet-analysis",
+                  "label": "Capture and explain a DNS lookup and HTTPS request with packet analysis",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operating-systems",
+          "title": "Operating Systems",
+          "description": "Understand how software uses processes, memory, files and hardware resources, then apply the concepts in Linux.",
+          "status": "planned",
+          "tag": "OS",
+          "checklist": [
+            {
+              "id": "processes-concurrency",
+              "title": "Processes & Concurrency",
+              "items": [
+                {
+                  "id": "processes-threads-scheduling-and-context-switches",
+                  "label": "Processes, threads, scheduling and context switches",
+                  "done": false
+                },
+                {
+                  "id": "synchronization-primitives-race-conditions-and-deadlocks",
+                  "label": "Synchronization primitives, race conditions and deadlocks",
+                  "done": false
+                },
+                {
+                  "id": "inter-process-communication-signals-and-file-descriptors",
+                  "label": "Inter-process communication, signals and file descriptors",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "memory-i-o",
+              "title": "Memory & I/O",
+              "items": [
+                {
+                  "id": "virtual-memory-paging-allocation-and-memory-mapped-files",
+                  "label": "Virtual memory, paging, allocation and memory-mapped files",
+                  "done": false
+                },
+                {
+                  "id": "file-systems-buffering-i-o-and-system-calls",
+                  "label": "File systems, buffering, I/O and system calls",
+                  "done": false
+                },
+                {
+                  "id": "measure-cpu-memory-disk-and-network-behavior",
+                  "label": "Measure CPU, memory, disk and network behavior",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "isolation-practice",
+              "title": "Isolation & Practice",
+              "items": [
+                {
+                  "id": "virtual-machines-containers-namespaces-and-cgroups",
+                  "label": "Virtual machines, containers, namespaces and cgroups",
+                  "done": false
+                },
+                {
+                  "id": "investigate-a-resource-constrained-process-with-linux-tooling",
+                  "label": "Investigate a resource-constrained process with Linux tooling",
+                  "done": false
+                },
+                {
+                  "id": "explain-concurrency-and-memory-trade-offs-in-a-real-application",
+                  "label": "Explain concurrency and memory trade-offs in a real application",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Database Specialist",
+          "description": "Master PostgreSQL internals, advanced SQL, indexing, query optimization, EXPLAIN ANALYZE, transactions, locking, replication, partitioning, backup and recovery. Develop practical expertise in Redis.",
+          "status": "planned",
+          "tag": "DATABASE",
+          "id": "database",
+          "checklist": [
+            {
+              "id": "postgresql",
+              "title": "PostgreSQL",
+              "items": [
+                {
+                  "id": "advanced-sql-joins-window-functions-and-ctes",
+                  "label": "Advanced SQL, joins, window functions and CTEs",
+                  "done": false
+                },
+                {
+                  "id": "indexes-query-plans-and-explain-analyze",
+                  "label": "Indexes, query plans and EXPLAIN ANALYZE",
+                  "done": false
+                },
+                {
+                  "id": "transactions-isolation-locks-and-deadlocks",
+                  "label": "Transactions, isolation, locks and deadlocks",
+                  "done": false
+                },
+                {
+                  "id": "partitioning-replication-and-operational-monitoring",
+                  "label": "Partitioning, replication and operational monitoring",
+                  "done": false
+                },
+                {
+                  "id": "backup-restore-and-recovery-drills",
+                  "label": "Backup, restore and recovery drills",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "redis",
+              "title": "Redis",
+              "items": [
+                {
+                  "id": "data-structures-expiration-and-eviction",
+                  "label": "Data structures, expiration and eviction",
+                  "done": false
+                },
+                {
+                  "id": "caching-patterns-and-invalidation",
+                  "label": "Caching patterns and invalidation",
+                  "done": false
+                },
+                {
+                  "id": "persistence-replication-and-failure-behavior",
+                  "label": "Persistence, replication and failure behavior",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Git Master",
+          "description": "Master Git internals, branching, rebasing, cherry-picking, bisecting, reflog, worktrees, hooks, conflict resolution and repository recovery.",
+          "status": "planned",
+          "tag": "GIT",
+          "id": "git",
+          "checklist": [
+            {
+              "id": "core-workflows",
+              "title": "Core workflows",
+              "items": [
+                {
+                  "id": "branches-merge-rebase-and-conflict-resolution",
+                  "label": "Branches, merge, rebase and conflict resolution",
+                  "done": false
+                },
+                {
+                  "id": "cherry-pick-revert-and-interactive-rebase",
+                  "label": "Cherry-pick, revert and interactive rebase",
+                  "done": false
+                },
+                {
+                  "id": "reflog-reset-and-recovery",
+                  "label": "Reflog, reset and recovery",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "advanced-practice",
+              "title": "Advanced practice",
+              "items": [
+                {
+                  "id": "bisect-to-isolate-regressions",
+                  "label": "Bisect to isolate regressions",
+                  "done": false
+                },
+                {
+                  "id": "worktrees-hooks-and-clean-commits",
+                  "label": "Worktrees, hooks and clean commits",
+                  "done": false
+                },
+                {
+                  "id": "git-objects-commits-and-repository-internals",
+                  "label": "Git objects, commits and repository internals",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nginx & Web Infrastructure Specialist",
+          "description": "Master reverse proxies, load balancing, TLS termination, caching, rate limiting, compression, virtual hosts and production-grade Nginx configuration.",
+          "status": "planned",
+          "tag": "INFRASTRUCTURE",
+          "id": "infrastructure",
+          "checklist": [
+            {
+              "id": "nginx-fundamentals",
+              "title": "Nginx fundamentals",
+              "items": [
+                {
+                  "id": "virtual-hosts-and-configuration-structure",
+                  "label": "Virtual hosts and configuration structure",
+                  "done": false
+                },
+                {
+                  "id": "reverse-proxying-upstreams-and-load-balancing",
+                  "label": "Reverse proxying, upstreams and load balancing",
+                  "done": false
+                },
+                {
+                  "id": "tls-termination-and-certificate-renewal",
+                  "label": "TLS termination and certificate renewal",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "production-operations",
+              "title": "Production operations",
+              "items": [
+                {
+                  "id": "caching-compression-and-static-assets",
+                  "label": "Caching, compression and static assets",
+                  "done": false
+                },
+                {
+                  "id": "rate-limiting-timeouts-and-request-limits",
+                  "label": "Rate limiting, timeouts and request limits",
+                  "done": false
+                },
+                {
+                  "id": "access-logs-health-checks-and-configuration-testing",
+                  "label": "Access logs, health checks and configuration testing",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clean-code-refactoring",
+          "title": "Clean Code & Refactoring",
+          "description": "Write understandable, resilient code and improve existing systems safely without changing behavior.",
+          "status": "planned",
+          "tag": "CRAFT",
+          "checklist": [
+            {
+              "id": "clean-code",
+              "title": "Clean Code",
+              "items": [
+                {
+                  "id": "use-clear-names-small-cohesive-functions-and-expressive-domain-concepts",
+                  "label": "Use clear names, small cohesive functions and expressive domain concepts",
+                  "done": false
+                },
+                {
+                  "id": "keep-control-flow-straightforward-and-handle-errors-explicitly",
+                  "label": "Keep control flow straightforward and handle errors explicitly",
+                  "done": false
+                },
+                {
+                  "id": "use-encapsulation-interfaces-and-composition-judiciously",
+                  "label": "Use encapsulation, interfaces and composition judiciously",
+                  "done": false
+                },
+                {
+                  "id": "apply-solid-and-avoid-duplication-without-premature-abstraction",
+                  "label": "Apply SOLID and avoid duplication without premature abstraction",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "refactoring-techniques",
+              "title": "Refactoring Techniques",
+              "items": [
+                {
+                  "id": "recognize-code-smells-and-identify-safe-change-boundaries",
+                  "label": "Recognize code smells and identify safe change boundaries",
+                  "done": false
+                },
+                {
+                  "id": "extract-function-extract-class-simplify-conditionals-and-replace-duplication",
+                  "label": "Extract function, extract class, simplify conditionals and replace duplication",
+                  "done": false
+                },
+                {
+                  "id": "introduce-seams-around-external-dependencies-and-isolate-side-effects",
+                  "label": "Introduce seams around external dependencies and isolate side effects",
+                  "done": false
+                },
+                {
+                  "id": "use-incremental-changes-code-review-and-automated-verification",
+                  "label": "Use incremental changes, code review and automated verification",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "applied-practice",
+              "title": "Applied Practice",
+              "items": [
+                {
+                  "id": "add-characterization-tests-before-refactoring-unfamiliar-code",
+                  "label": "Add characterization tests before refactoring unfamiliar code",
+                  "done": false
+                },
+                {
+                  "id": "refactor-a-real-module-in-small-behavior-preserving-steps",
+                  "label": "Refactor a real module in small behavior-preserving steps",
+                  "done": false
+                },
+                {
+                  "id": "review-the-result-for-readability-tests-and-performance-regressions",
+                  "label": "Review the result for readability, tests and performance regressions",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Debugging & Troubleshooting",
+          "description": "Develop systematic debugging skills for application crashes, memory leaks, network failures, database bottlenecks and production incidents using debuggers, profilers, diagnostic tools and log analysis.",
+          "status": "planned",
+          "tag": "DEBUGGING",
+          "id": "debugging",
+          "checklist": [
+            {
+              "id": "investigation",
+              "title": "Investigation",
+              "items": [
+                {
+                  "id": "reproduce-and-isolate-a-failure",
+                  "label": "Reproduce and isolate a failure",
+                  "done": false
+                },
+                {
+                  "id": "use-debuggers-breakpoints-and-stack-traces",
+                  "label": "Use debuggers, breakpoints and stack traces",
+                  "done": false
+                },
+                {
+                  "id": "correlate-logs-traces-and-metrics",
+                  "label": "Correlate logs, traces and metrics",
+                  "done": false
+                },
+                {
+                  "id": "form-and-test-hypotheses-reduce-to-a-minimal-reproducible-case",
+                  "label": "Form and test hypotheses; reduce to a minimal reproducible case",
+                  "done": false
+                },
+                {
+                  "id": "use-git-bisect-and-compare-working-versus-failing-environments",
+                  "label": "Use git bisect and compare working versus failing environments",
+                  "done": false
+                },
+                {
+                  "id": "check-logs-metrics-traces-and-system-resource-signals-before-changing-code",
+                  "label": "Check logs, metrics, traces and system resource signals before changing code",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "practical-exercises",
+              "title": "Practical exercises",
+              "items": [
+                {
+                  "id": "investigate-a-memory-leak-and-cpu-spike",
+                  "label": "Investigate a memory leak and CPU spike",
+                  "done": false
+                },
+                {
+                  "id": "diagnose-a-network-failure-and-slow-query",
+                  "label": "Diagnose a network failure and slow query",
+                  "done": false
+                },
+                {
+                  "id": "write-an-incident-timeline-and-root-cause-analysis",
+                  "label": "Write an incident timeline and root-cause analysis",
+                  "done": false
+                },
+                {
+                  "id": "debug-an-intermittent-race-or-timeout-with-targeted-instrumentation",
+                  "label": "Debug an intermittent race or timeout with targeted instrumentation",
+                  "done": false
+                },
+                {
+                  "id": "verify-a-root-cause-fix-and-add-a-focused-regression-test",
+                  "label": "Verify a root-cause fix and add a focused regression test",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Performance Engineering Specialist",
+          "description": "Master CPU profiling, memory profiling, event loop analysis, concurrency, benchmarking, load testing and application optimization using Clinic.js, Node.js Inspector, k6, autocannon and flame graphs.",
+          "status": "planned",
+          "tag": "PERFORMANCE",
+          "id": "performance",
+          "checklist": [
+            {
+              "id": "measure-first",
+              "title": "Measure first",
+              "items": [
+                {
+                  "id": "define-baselines-latency-percentiles-and-throughput",
+                  "label": "Define baselines, latency percentiles and throughput",
+                  "done": false
+                },
+                {
+                  "id": "design-realistic-benchmarks-and-load-tests",
+                  "label": "Design realistic benchmarks and load tests",
+                  "done": false
+                },
+                {
+                  "id": "profile-cpu-memory-and-event-loop-behavior",
+                  "label": "Profile CPU, memory and event-loop behavior",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "optimize-validate",
+              "title": "Optimize & validate",
+              "items": [
+                {
+                  "id": "use-node-js-inspector-clinic-js-and-flame-graphs",
+                  "label": "Use Node.js Inspector, Clinic.js and flame graphs",
+                  "done": false
+                },
+                {
+                  "id": "load-test-with-k6-or-autocannon",
+                  "label": "Load-test with k6 or autocannon",
+                  "done": false
+                },
+                {
+                  "id": "identify-bottlenecks-improve-and-compare-results",
+                  "label": "Identify bottlenecks, improve and compare results",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Observability Specialist",
+          "description": "Master structured logging, metrics, distributed tracing, alerting, dashboards and incident analysis using OpenTelemetry, Prometheus, Grafana, Loki and Jaeger.",
+          "status": "planned",
+          "tag": "OBSERVABILITY",
+          "id": "observability",
+          "checklist": [
+            {
+              "id": "signals",
+              "title": "Signals",
+              "items": [
+                {
+                  "id": "structured-logs-and-correlation-ids",
+                  "label": "Structured logs and correlation IDs",
+                  "done": false
+                },
+                {
+                  "id": "metrics-labels-and-red-use-methods",
+                  "label": "Metrics, labels and RED / USE methods",
+                  "done": false
+                },
+                {
+                  "id": "distributed-traces-and-context-propagation",
+                  "label": "Distributed traces and context propagation",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "hands-on",
+              "title": "Hands-on",
+              "items": [
+                {
+                  "id": "instrument-an-application-with-opentelemetry",
+                  "label": "Instrument an application with OpenTelemetry",
+                  "done": false
+                },
+                {
+                  "id": "build-prometheus-and-grafana-dashboards",
+                  "label": "Build Prometheus and Grafana dashboards",
+                  "done": false
+                },
+                {
+                  "id": "explore-logs-in-loki-and-traces-in-jaeger",
+                  "label": "Explore logs in Loki and traces in Jaeger",
+                  "done": false
+                },
+                {
+                  "id": "design-actionable-alerts-and-incident-runbooks",
+                  "label": "Design actionable alerts and incident runbooks",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Automation & Scripting Master",
+          "description": "Master Bash, Python and Node.js scripting to automate repetitive engineering tasks, infrastructure operations, data processing and administrative workflows using jq, yq, Miller and cron.",
+          "status": "planned",
+          "tag": "AUTOMATION",
+          "id": "automation",
+          "checklist": [
+            {
+              "id": "scripting",
+              "title": "Scripting",
+              "items": [
+                {
+                  "id": "bash-quoting-exit-codes-and-pipelines",
+                  "label": "Bash: quoting, exit codes and pipelines",
+                  "done": false
+                },
+                {
+                  "id": "python-and-node-js-cli-scripts",
+                  "label": "Python and Node.js CLI scripts",
+                  "done": false
+                },
+                {
+                  "id": "process-json-and-yaml-with-jq-and-yq",
+                  "label": "Process JSON and YAML with jq and yq",
+                  "done": false
+                },
+                {
+                  "id": "transform-structured-data-with-miller",
+                  "label": "Transform structured data with Miller",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "operations",
+              "title": "Operations",
+              "items": [
+                {
+                  "id": "schedule-tasks-with-cron-and-handle-failures",
+                  "label": "Schedule tasks with cron and handle failures",
+                  "done": false
+                },
+                {
+                  "id": "make-scripts-idempotent-and-safe-to-rerun",
+                  "label": "Make scripts idempotent and safe to rerun",
+                  "done": false
+                },
+                {
+                  "id": "add-tests-logging-and-documentation",
+                  "label": "Add tests, logging and documentation",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Containerization Specialist",
+          "description": "Deeply understand Docker images, containers, volumes, networking, namespaces, cgroups, multi-stage builds, container security and resource management.",
+          "status": "planned",
+          "tag": "CONTAINERS",
+          "id": "containers",
+          "checklist": [
+            {
+              "id": "docker-foundations",
+              "title": "Docker foundations",
+              "items": [
+                {
+                  "id": "images-layers-registries-and-multi-stage-builds",
+                  "label": "Images, layers, registries and multi-stage builds",
+                  "done": false
+                },
+                {
+                  "id": "container-lifecycle-networking-and-volumes",
+                  "label": "Container lifecycle, networking and volumes",
+                  "done": false
+                },
+                {
+                  "id": "resource-limits-and-health-checks",
+                  "label": "Resource limits and health checks",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "deeper-understanding",
+              "title": "Deeper understanding",
+              "items": [
+                {
+                  "id": "namespaces-and-cgroups",
+                  "label": "Namespaces and cgroups",
+                  "done": false
+                },
+                {
+                  "id": "run-as-non-root-and-minimize-image-contents",
+                  "label": "Run as non-root and minimize image contents",
+                  "done": false
+                },
+                {
+                  "id": "scan-images-and-manage-secrets-safely",
+                  "label": "Scan images and manage secrets safely",
+                  "done": false
+                },
+                {
+                  "id": "debug-and-inspect-running-containers",
+                  "label": "Debug and inspect running containers",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Software Testing Specialist",
+          "description": "Master unit testing, integration testing, end-to-end testing, contract testing, regression testing and test-driven development using Jest, Vitest, Playwright, Supertest and Testcontainers.",
+          "status": "planned",
+          "tag": "TESTING",
+          "id": "testing",
+          "checklist": [
+            {
+              "id": "test-strategy",
+              "title": "Test strategy",
+              "items": [
+                {
+                  "id": "unit-integration-and-end-to-end-boundaries",
+                  "label": "Unit, integration and end-to-end boundaries",
+                  "done": false
+                },
+                {
+                  "id": "test-design-fixtures-and-deterministic-tests",
+                  "label": "Test design, fixtures and deterministic tests",
+                  "done": false
+                },
+                {
+                  "id": "contract-regression-and-exploratory-testing",
+                  "label": "Contract, regression and exploratory testing",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "hands-on",
+              "title": "Hands-on",
+              "items": [
+                {
+                  "id": "write-unit-tests-with-jest-or-vitest",
+                  "label": "Write unit tests with Jest or Vitest",
+                  "done": false
+                },
+                {
+                  "id": "test-apis-with-supertest",
+                  "label": "Test APIs with Supertest",
+                  "done": false
+                },
+                {
+                  "id": "use-testcontainers-for-integration-tests",
+                  "label": "Use Testcontainers for integration tests",
+                  "done": false
+                },
+                {
+                  "id": "automate-browser-flows-with-playwright",
+                  "label": "Automate browser flows with Playwright",
+                  "done": false
+                },
+                {
+                  "id": "practice-test-driven-development-on-a-small-feature",
+                  "label": "Practice test-driven development on a small feature",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Authentication & Identity Specialist",
+          "description": "Master OAuth 2.0, OpenID Connect, SAML, JWT, RBAC, ABAC, PKCE, session management, single sign-on, identity federation and secure authentication architecture.",
+          "status": "planned",
+          "tag": "IDENTITY",
+          "id": "identity",
+          "checklist": [
+            {
+              "id": "identity-foundations",
+              "title": "Identity foundations",
+              "items": [
+                {
+                  "id": "authentication-vs-authorization-sessions-and-cookies",
+                  "label": "Authentication vs authorization; sessions and cookies",
+                  "done": false
+                },
+                {
+                  "id": "oauth-2-0-and-openid-connect-flows",
+                  "label": "OAuth 2.0 and OpenID Connect flows",
+                  "done": false
+                },
+                {
+                  "id": "pkce-token-lifetimes-and-refresh-tokens",
+                  "label": "PKCE, token lifetimes and refresh tokens",
+                  "done": false
+                },
+                {
+                  "id": "jwt-validation-and-key-rotation",
+                  "label": "JWT validation and key rotation",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "architecture",
+              "title": "Architecture",
+              "items": [
+                {
+                  "id": "rbac-abac-and-least-privilege",
+                  "label": "RBAC, ABAC and least privilege",
+                  "done": false
+                },
+                {
+                  "id": "sso-identity-federation-and-saml",
+                  "label": "SSO, identity federation and SAML",
+                  "done": false
+                },
+                {
+                  "id": "threat-model-common-authentication-flows",
+                  "label": "Threat model common authentication flows",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "AI Engineering Specialist",
+          "description": "Master LLM application architecture, agentic workflows, tool calling, structured outputs, RAG, embeddings, vector databases, context engineering, evaluation and production-grade AI systems.",
+          "status": "planned",
+          "tag": "AI",
+          "id": "ai",
+          "checklist": [
+            {
+              "id": "foundations",
+              "title": "Foundations",
+              "items": [
+                {
+                  "id": "llm-application-architecture-and-context-management",
+                  "label": "LLM application architecture and context management",
+                  "done": false
+                },
+                {
+                  "id": "structured-outputs-and-tool-calling",
+                  "label": "Structured outputs and tool calling",
+                  "done": false
+                },
+                {
+                  "id": "embeddings-retrieval-and-rag",
+                  "label": "Embeddings, retrieval and RAG",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "production-practice",
+              "title": "Production practice",
+              "items": [
+                {
+                  "id": "build-and-evaluate-a-retrieval-backed-application",
+                  "label": "Build and evaluate a retrieval-backed application",
+                  "done": false
+                },
+                {
+                  "id": "design-agent-workflows-with-clear-tool-boundaries",
+                  "label": "Design agent workflows with clear tool boundaries",
+                  "done": false
+                },
+                {
+                  "id": "create-evaluation-datasets-and-track-quality",
+                  "label": "Create evaluation datasets and track quality",
+                  "done": false
+                },
+                {
+                  "id": "address-prompt-injection-privacy-latency-and-cost",
+                  "label": "Address prompt injection, privacy, latency and cost",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-04",
+      "number": "04",
+      "title": "Applied Mastery",
+      "description": "Turn knowledge into evidence through projects, realistic exercises, communication and reflection. Revisit earlier topics as you build.",
+      "milestones": [
+        {
+          "id": "interview-practice",
+          "title": "Interview Readiness",
+          "description": "Turn knowledge into calm, clear, repeatable interview performance.",
+          "status": "planned",
+          "tag": "INTERVIEWS",
+          "checklist": [
+            {
+              "id": "dsa-practice",
+              "title": "DSA practice",
+              "items": [
+                {
+                  "id": "practice-unseen-problems-across-all-nine-topics-and-explain-trade-offs",
+                  "label": "Practice unseen problems across all nine topics and explain trade-offs",
+                  "done": false
+                },
+                {
+                  "id": "review-mistakes-and-revisit-problems-at-spaced-intervals",
+                  "label": "Review mistakes and revisit problems at spaced intervals",
+                  "done": false
+                },
+                {
+                  "id": "practice-timed-coding-interviews-edge-cases-and-complexity-analysis",
+                  "label": "Practice timed coding interviews, edge cases and complexity analysis",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "design-practice",
+              "title": "Design practice",
+              "items": [
+                {
+                  "id": "complete-timed-high-level-design-mock-interviews",
+                  "label": "Complete timed high-level design mock interviews",
+                  "done": false
+                },
+                {
+                  "id": "implement-and-explain-low-level-design-exercises-with-tests",
+                  "label": "Implement and explain low-level design exercises with tests",
+                  "done": false
+                },
+                {
+                  "id": "practice-clear-technical-communication-and-feedback-driven-improvement",
+                  "label": "Practice clear technical communication and feedback-driven improvement",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "production-project",
+          "title": "Production-Ready Service",
+          "description": "Build and operate one meaningful service end to end, showing engineering judgment rather than just feature count.",
+          "status": "planned",
+          "tag": "PROJECT",
+          "checklist": [
+            {
+              "id": "build",
+              "title": "Build",
+              "items": [
+                {
+                  "id": "write-requirements-architecture-decisions-and-api-contracts",
+                  "label": "Write requirements, architecture decisions and API contracts",
+                  "done": false
+                },
+                {
+                  "id": "implement-a-tested-service-with-persistent-storage-and-authorization",
+                  "label": "Implement a tested service with persistent storage and authorization",
+                  "done": false
+                },
+                {
+                  "id": "apply-clean-code-safe-refactoring-and-defensive-error-handling",
+                  "label": "Apply clean code, safe refactoring and defensive error handling",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "operate",
+              "title": "Operate",
+              "items": [
+                {
+                  "id": "deploy-with-containers-infrastructure-as-code-and-ci-cd",
+                  "label": "Deploy with containers, infrastructure as code and CI/CD",
+                  "done": false
+                },
+                {
+                  "id": "add-structured-logs-metrics-traces-alerts-and-dashboards",
+                  "label": "Add structured logs, metrics, traces, alerts and dashboards",
+                  "done": false
+                },
+                {
+                  "id": "load-test-profile-a-bottleneck-and-document-improvements",
+                  "label": "Load test, profile a bottleneck and document improvements",
+                  "done": false
+                },
+                {
+                  "id": "test-backups-restoration-and-a-failure-recovery-scenario",
+                  "label": "Test backups, restoration and a failure-recovery scenario",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Review",
+              "items": [
+                {
+                  "id": "threat-model-the-service-and-address-findings",
+                  "label": "Threat-model the service and address findings",
+                  "done": false
+                },
+                {
+                  "id": "write-a-runbook-architecture-diagram-and-lessons-learned",
+                  "label": "Write a runbook, architecture diagram and lessons learned",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cloud-comparison",
+          "title": "Azure & Google Cloud Project",
+          "description": "Deploy a comparable workload on both clouds and document practical trade-offs.",
+          "status": "planned",
+          "tag": "MULTICLOUD",
+          "checklist": [
+            {
+              "id": "azure",
+              "title": "Azure",
+              "items": [
+                {
+                  "id": "deploy-a-secure-workload-with-least-privilege-identity-and-network-controls",
+                  "label": "Deploy a secure workload with least-privilege identity and network controls",
+                  "done": false
+                },
+                {
+                  "id": "automate-deployment-and-observe-health-cost-and-recovery",
+                  "label": "Automate deployment and observe health, cost and recovery",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "google-cloud",
+              "title": "Google Cloud",
+              "items": [
+                {
+                  "id": "deploy-a-comparable-workload-with-iam-networking-and-observability",
+                  "label": "Deploy a comparable workload with IAM, networking and observability",
+                  "done": false
+                },
+                {
+                  "id": "automate-release-and-practice-incident-diagnosis",
+                  "label": "Automate release and practice incident diagnosis",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "compare",
+              "title": "Compare",
+              "items": [
+                {
+                  "id": "document-architecture-operations-reliability-and-cost-differences",
+                  "label": "Document architecture, operations, reliability and cost differences",
+                  "done": false
+                },
+                {
+                  "id": "tear-down-or-budget-resources-to-avoid-unexpected-costs",
+                  "label": "Tear down or budget resources to avoid unexpected costs",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engineering-leadership",
+          "title": "Technical Leadership",
+          "description": "Practice the judgment, communication and collaboration expected of experienced engineers.",
+          "status": "planned",
+          "tag": "LEADERSHIP",
+          "checklist": [
+            {
+              "id": "communication",
+              "title": "Communication",
+              "items": [
+                {
+                  "id": "write-concise-design-proposals-and-record-key-decisions",
+                  "label": "Write concise design proposals and record key decisions",
+                  "done": false
+                },
+                {
+                  "id": "give-and-incorporate-constructive-code-and-design-review-feedback",
+                  "label": "Give and incorporate constructive code and design review feedback",
+                  "done": false
+                },
+                {
+                  "id": "explain-technical-trade-offs-to-technical-and-nontechnical-audiences",
+                  "label": "Explain technical trade-offs to technical and nontechnical audiences",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "id": "impact",
+              "title": "Impact",
+              "items": [
+                {
+                  "id": "lead-a-scoped-improvement-from-problem-definition-through-measurement",
+                  "label": "Lead a scoped improvement from problem definition through measurement",
+                  "done": false
+                },
+                {
+                  "id": "mentor-or-share-a-practical-learning-with-peers",
+                  "label": "Mentor or share a practical learning with peers",
+                  "done": false
+                },
+                {
+                  "id": "review-outcomes-and-choose-the-next-highest-impact-learning-goal",
+                  "label": "Review outcomes and choose the next highest-impact learning goal",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
