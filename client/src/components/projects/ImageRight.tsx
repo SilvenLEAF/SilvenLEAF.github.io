@@ -7,8 +7,8 @@ function ImageRight({ title, links, images, technology, description }: IProjectD
 
       <div>
         <div className="myProjectImageHolder">
-          <img src={images.image3d} alt="" loading="lazy" decoding="async" className="my3dProjectImage" />
-          <img src={images.image2d} alt="" loading="lazy" decoding="async" className="my2dProjectImage" />
+          <img src={images.image3d} alt="" loading="lazy" decoding="async" width="400" height="720" className="my3dProjectImage" />
+          <img src={images.image2d} alt="" loading="lazy" decoding="async" width="400" height="720" className="my2dProjectImage" />
         </div>
       </div>
 

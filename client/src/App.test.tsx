@@ -10,7 +10,7 @@ test('renders the portfolio and its main sections', () => {
 });
 
 
-test('reveals My Dream only when the star is dropped on the work button', () => {
+test('reveals My Dream only when the star is dropped on the dream badge', () => {
   class TestPointerEvent extends MouseEvent {
     pointerId: number;
     constructor(type: string, options: PointerEventInit = {}) { super(type, options); this.pointerId = options.pointerId ?? 1; }
@@ -19,9 +19,9 @@ test('reveals My Dream only when the star is dropped on the work button', () => 
   vi.useFakeTimers();
   sessionStorage.setItem('silvenleaf-journey-visible', 'yes');
   render(<App />);
-  const star = screen.getByRole('button', { name: /move star to explore/i });
-  const work = screen.getByRole('link', { name: /explore my work/i });
-  vi.spyOn(work, 'getBoundingClientRect').mockReturnValue({ left: 100, right: 200, top: 100, bottom: 150, width: 100, height: 50, x: 100, y: 100, toJSON: () => ({}) });
+  const star = screen.getByRole('button', { name: /move star to dream/i });
+  const badge = screen.getByRole('button', { name: /^dream\. build\. repeat\.$/i });
+  vi.spyOn(badge, 'getBoundingClientRect').mockReturnValue({ left: 100, right: 200, top: 100, bottom: 150, width: 100, height: 50, x: 100, y: 100, toJSON: () => ({}) });
   expect(document.querySelector('.roadmap-nav-link')).not.toBeInTheDocument();
   fireEvent.pointerDown(star, { pointerId: 1, clientX: 10, clientY: 10, button: 0 });
   fireEvent.pointerUp(star, { pointerId: 1, clientX: 50, clientY: 50 });
@@ -45,4 +45,16 @@ test('reveals My Dream only when the star is dropped on the work button', () => 
   expect(document.querySelector('.roadmap-nav-link')).not.toBeInTheDocument();
   vi.useRealTimers();
   vi.unstubAllGlobals();
+});
+
+test('the mobile navigation still opens and closes', async () => {
+  const { default: M } = await import('materialize-css');
+  render(<App />);
+  const menu = document.getElementById('mobilenav')!;
+  const sideNav = M.Sidenav.getInstance(menu);
+  expect(sideNav).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }));
+  expect(sideNav.isOpen).toBe(true);
+  fireEvent.click(menu.querySelector('a.sidenav-close')!);
+  expect(sideNav.isOpen).toBe(false);
 });

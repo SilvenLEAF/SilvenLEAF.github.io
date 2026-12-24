@@ -14,8 +14,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/MyMovieList3d.png",
-      image2d: "/images/projects/MyMovieList2d.png"
+      image3d: "/images/projects/optimized/MyMovieList3d.webp",
+      image2d: "/images/projects/optimized/MyMovieList2d.webp"
     },
 
 
@@ -44,8 +44,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/GamifyHouseWorks3d.png",
-      image2d: "/images/projects/GamifyHouseWorks2d.png"
+      image3d: "/images/projects/optimized/GamifyHouseWorks3d.webp",
+      image2d: "/images/projects/optimized/GamifyHouseWorks2d.webp"
     },
 
 
@@ -77,8 +77,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/URLShortener3d.png",
-      image2d: "/images/projects/URLShortener2d.png"
+      image3d: "/images/projects/optimized/URLShortener3d.webp",
+      image2d: "/images/projects/optimized/URLShortener2d.webp"
     },
 
 
@@ -113,8 +113,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/DomainChecker3d.png",
-      image2d: "/images/projects/DomainChecker2d.png"
+      image3d: "/images/projects/optimized/DomainChecker3d.webp",
+      image2d: "/images/projects/optimized/DomainChecker2d.webp"
     },
 
 
@@ -148,8 +148,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/YTDownloader3d.png",
-      image2d: "/images/projects/YTDownloader2d.png"
+      image3d: "/images/projects/optimized/YTDownloader3d.webp",
+      image2d: "/images/projects/optimized/YTDownloader2d.webp"
     },
 
 
@@ -181,8 +181,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/LingHun3d.png",
-      image2d: "/images/projects/LingHun2d.png"
+      image3d: "/images/projects/optimized/LingHun3d.webp",
+      image2d: "/images/projects/optimized/LingHun2d.webp"
     },
 
 
@@ -212,8 +212,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/MusicAPP3d.png",
-      image2d: "/images/projects/MusicAPP2d.png"
+      image3d: "/images/projects/optimized/MusicAPP3d.webp",
+      image2d: "/images/projects/optimized/MusicAPP2d.webp"
     },
 
 
@@ -253,8 +253,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/JobSearchAPP3d.png",
-      image2d: "/images/projects/JobSearchAPP2d.png"
+      image3d: "/images/projects/optimized/JobSearchAPP3d.webp",
+      image2d: "/images/projects/optimized/JobSearchAPP2d.webp"
     },
 
 
@@ -296,8 +296,8 @@ const ProjectData: IProjectDataItem[] = [
     },
 
     images: {
-      image3d: "/images/projects/ToDoAPP3d.png",
-      image2d: "/images/projects/ToDoAPP2d.png"
+      image3d: "/images/projects/optimized/ToDoAPP3d.webp",
+      image2d: "/images/projects/optimized/ToDoAPP2d.webp"
     },
 
 

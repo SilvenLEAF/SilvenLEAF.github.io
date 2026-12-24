@@ -2,38 +2,38 @@ export default [
   {      
     name: "DomainChecker",
     link: "#DomainChecker",
-    image: "/images/projects/DomainChecker2d.png",
+    image: "/images/projects/optimized/DomainChecker2d.webp",
   },{
     name: "YTDownloader",
     link: "#YTDownloader",
-    image: "/images/projects/YTDownloader2d.png",
+    image: "/images/projects/optimized/YTDownloader2d.webp",
   },{
     name: "URLShortener",
     link: "#URLShortener",
-    image: "/images/projects/URLShortener2d.png",
+    image: "/images/projects/optimized/URLShortener2d.webp",
   },{
     name: "MyMovieList",
     link: "#MyMovieList",
-    image: "/images/projects/MyMovieList2d.png",
+    image: "/images/projects/optimized/MyMovieList2d.webp",
   },{
     name: "GamifyHouseWorks",
     link: "#GamifyHouseWorks",
-    image: "/images/projects/GamifyHouseWorks2d.png",
+    image: "/images/projects/optimized/GamifyHouseWorks2d.webp",
   },{
     name: "MusicAPP",
     link: "#MusicAPP",
-    image: "/images/projects/MusicAPP2d.png",
+    image: "/images/projects/optimized/MusicAPP2d.webp",
   },{
     name: "JobSearchAPP",
     link: "#JobSearchAPP",
-    image: "/images/projects/JobSearchAPP2d.png",
+    image: "/images/projects/optimized/JobSearchAPP2d.webp",
   },{
     name: "LingHun",
     link: "#LingHun",
-    image: "/images/projects/LingHun2d.png",
+    image: "/images/projects/optimized/LingHun2d.webp",
   },{
     name: "ToDoAPP",
     link: "#ToDoAPP",
-    image: "/images/projects/ToDoAPP2d.png",
+    image: "/images/projects/optimized/ToDoAPP2d.webp",
   }
 ]

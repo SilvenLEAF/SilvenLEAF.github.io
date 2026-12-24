@@ -94,7 +94,7 @@ export default function Roadmap() {
               tomorrow.
             </p>
             <form className="roadmap-unlock-form" onSubmit={handleUnlock}>
-              <label htmlFor="roadmap-password">Your password</label>
+              <label htmlFor="roadmap-password">Our password</label>
               <div className="gate-input-wrap">
                 <i className="fas fa-key" aria-hidden="true" />
                 <input
@@ -102,7 +102,7 @@ export default function Roadmap() {
                   id="roadmap-password"
                   type={showPassword ? "text" : "password"}
                   autoComplete="current-password"
-                  placeholder="Enter your password"
+                  placeholder="Enter our password"
                   value={password}
                   onChange={(event) => setPassword(event.target.value)}
                   aria-invalid={Boolean(error)}
@@ -243,8 +243,8 @@ export default function Roadmap() {
         <div className="roadmap-progress-controls">
           <p className="roadmap-progress-hint">
             {storageAvailable
-              ? "Your checkmarks are saved in this browser."
-              : "Your checkmarks cannot be saved in this browser."}
+              ? "Our checkmarks are saved in this browser."
+              : "Our checkmarks cannot be saved in this browser."}
           </p>
           {!confirmReset ? (
             <button
@@ -306,7 +306,7 @@ export default function Roadmap() {
         <div className="roadmap-ending">
           <span>✦</span>
           <p>See you on the other side of tomorrow.</p>
-          <small>WITH LOVE, YOUR PRESENT SELF</small>
+          <small>WITH LOVE, OUR PRESENT SELF</small>
         </div>
         <section className="future-skills" aria-labelledby="future-skills-title">
           <div className="future-skills-heading">

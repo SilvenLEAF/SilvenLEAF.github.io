@@ -4,38 +4,38 @@ function FrontendSkills() {
   return (
     <div className="mySkillSectionHolder">
       <div className="mySkillSectionIcon">
-        <img src="/images/frontend.svg" alt="" />
+        <img loading="lazy" decoding="async" width="40" height="40" src="/images/frontend.svg" alt="" />
       </div>
 
       <h5 className="mySkillSectionTitle">FrontEND</h5>
       <ul className="mySkillSectionSkills">
 
         <li>
-          <img src="/images/skills/javascript.svg" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/javascript.svg" alt="" />
           JavaScript
         </li>
         <li>
-          <img src="/images/skills/typescript.svg" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/typescript.svg" alt="" />
           TypeScript
         </li>
         <li>
-          <img src="/images/skills/react.svg" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/react.svg" alt="" />
           React
         </li>
         <li>
-          <img src="/images/skills/redux.svg" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/redux.svg" alt="" />
           Redux
         </li>
         <li>
-          <img src="/images/skills/react.svg" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/react.svg" alt="" />
           React Native
         </li>
         <li>
-          <img src="/images/skills/sass.svg" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/sass.svg" alt="" />
           SASS
         </li>
         <li>
-          <img src="/images/skills/uikitten.png" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/uikitten-small.png" alt="" />
           UI Kitten
         </li>
         {/* <li>
@@ -43,7 +43,7 @@ function FrontendSkills() {
           Framer Motion
         </li> */}
         <li>
-          <img src="/images/skills/materialize.svg" alt="" />
+          <img loading="lazy" decoding="async" width="20" height="20" src="/images/skills/materialize.svg" alt="" />
           Materialize
         </li>
 

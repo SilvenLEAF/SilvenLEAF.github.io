@@ -5,7 +5,7 @@ import futureSkills from '../../data/dreamskills.json';
 
 test('checks the access code before showing the journey', () => {
   render(<Roadmap />);
-  const input = screen.getByLabelText('Your password');
+  const input = screen.getByLabelText('Our password');
   fireEvent.change(input, { target: { value: 'wrong password' } });
   fireEvent.click(screen.getByRole('button', { name: /open the journey/i }));
   expect(screen.getByRole('alert')).toHaveTextContent(/password doesn’t match/i);
@@ -18,7 +18,7 @@ test('checks the access code before showing the journey', () => {
 test('saves checklist progress and restores it after reopening', () => {
   localStorage.clear();
   const view = render(<Roadmap />);
-  fireEvent.change(screen.getByLabelText('Your password'), { target: { value: roadmap.accessCode } });
+  fireEvent.change(screen.getByLabelText('Our password'), { target: { value: roadmap.accessCode } });
   fireEvent.click(screen.getByRole('button', { name: /open the journey/i }));
   const item = roadmap.chapters[0].milestones[0].checklist[0].items[0];
   const checkbox = screen.getByLabelText(item.label);
@@ -31,7 +31,7 @@ test('saves checklist progress and restores it after reopening', () => {
   expect(screen.getByRole('progressbar', { name: 'Data Structures & Algorithms checklist progress' })).toHaveAttribute('aria-valuenow', '1');
   view.unmount();
   render(<Roadmap />);
-  fireEvent.change(screen.getByLabelText('Your password'), { target: { value: roadmap.accessCode } });
+  fireEvent.change(screen.getByLabelText('Our password'), { target: { value: roadmap.accessCode } });
   fireEvent.click(screen.getByRole('button', { name: /open the journey/i }));
   expect(screen.getByLabelText(item.label)).toBeChecked();
   localStorage.clear();
@@ -62,7 +62,7 @@ test('all milestones have uniquely identified checklist items and DSA has nine t
 test('reset requires confirmation, clears saved progress and survives reopening', () => {
   localStorage.clear();
   const view = render(<Roadmap />);
-  fireEvent.change(screen.getByLabelText('Your password'), { target: { value: roadmap.accessCode } });
+  fireEvent.change(screen.getByLabelText('Our password'), { target: { value: roadmap.accessCode } });
   fireEvent.click(screen.getByRole('button', { name: /open the journey/i }));
   const item = roadmap.chapters[0].milestones[0].checklist[0].items[0];
   fireEvent.click(screen.getByLabelText(item.label));
@@ -76,7 +76,7 @@ test('reset requires confirmation, clears saved progress and survives reopening'
   expect(screen.getByRole('progressbar', { name: 'Overall checklist progress' })).toHaveAttribute('aria-valuenow', '0');
   view.unmount();
   render(<Roadmap />);
-  fireEvent.change(screen.getByLabelText('Your password'), { target: { value: roadmap.accessCode } });
+  fireEvent.change(screen.getByLabelText('Our password'), { target: { value: roadmap.accessCode } });
   fireEvent.click(screen.getByRole('button', { name: /open the journey/i }));
   expect(screen.getByLabelText(item.label)).not.toBeChecked();
   localStorage.clear();
@@ -84,7 +84,7 @@ test('reset requires confirmation, clears saved progress and survives reopening'
 
 test('can show and hide the password', () => {
   render(<Roadmap />);
-  const input = screen.getByLabelText('Your password');
+  const input = screen.getByLabelText('Our password');
   expect(input).toHaveAttribute('type', 'password');
   fireEvent.click(screen.getByRole('button', { name: 'Show password' }));
   expect(input).toHaveAttribute('type', 'text');
@@ -95,7 +95,7 @@ test('can show and hide the password', () => {
 
 test('renders the future skills configured in JSON', () => {
   render(<Roadmap />);
-  fireEvent.change(screen.getByLabelText('Your password'), { target: { value: roadmap.accessCode } });
+  fireEvent.change(screen.getByLabelText('Our password'), { target: { value: roadmap.accessCode } });
   fireEvent.click(screen.getByRole('button', { name: /open the journey/i }));
   expect(screen.getByRole('heading', { name: futureSkills.title })).toBeInTheDocument();
   const futureSection = within(screen.getByRole('region', { name: futureSkills.title }));

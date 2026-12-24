@@ -30,11 +30,11 @@ jobs:
       - name: Install packages
         run: cd client && npm ci
       
-      # Runs a set of commands using the runners shell
+      - name: Test
+        run: cd client && npm test
+
       - name: Build
-        run: |
-          echo started Building
-          cd client && CI=false && npm run build
+        run: cd client && npm run build
       
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@4.1.5

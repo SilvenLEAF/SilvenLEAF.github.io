@@ -1,7 +1,4 @@
-import M from 'materialize-css'
-// import './../../styles/Navbar.scss'
-
-import React, { useEffect } from 'react'
+import React from 'react'
 import { Link } from 'react-router-dom'
 import { consumeJourney, useJourneyVisibility } from '../roadmap/visibility'
 
@@ -9,9 +6,6 @@ import { consumeJourney, useJourneyVisibility } from '../roadmap/visibility'
 
 function Navbar() {
   const showJourney = useJourneyVisibility();
-  useEffect(()=>{
-    M.AutoInit();
-  }, [])
 
 
   return (

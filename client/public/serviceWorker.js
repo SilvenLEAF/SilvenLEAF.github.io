@@ -1,50 +1,24 @@
-const CACHE_NAME = "version-1";
-const urlsToCache = ["index.html", "offline.html"]
+// Cache only the offline document. Normal assets remain network-managed so a
+// deployment cannot mix a cached HTML shell with a different build's scripts.
+const CACHE_PREFIX = 'silvenleaf-offline-';
+const CACHE_NAME = `${CACHE_PREFIX}v1`;
+const OFFLINE_URL = new URL('offline.html', self.registration.scope).href;
 
-const self = this;
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.add(new Request(OFFLINE_URL, { cache: 'reload' }))));
+});
 
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(names => Promise.all(
+    names.filter(name => name.startsWith(CACHE_PREFIX) && name !== CACHE_NAME).map(name => caches.delete(name))
+  )));
+});
 
-
-
-
-// Install SW
-self.addEventListener('install', (event)=>{
-  event.waitUntil(
-    caches.open(CACHE_NAME)
-    .then(cache => {
-      return cache.addAll(urlsToCache)
-    })
-  )
-})
-
-
-
-// Listen for requests
-self.addEventListener('fetch', event =>{
-  event.respondWith(
-    caches.match(event.request)
-    .then(()=>{
-      return fetch(event.request).catch(()=> caches.match('offline.html'))
-    })
-  )
-})
-
-
-
-
-// Activate the Service Workers
-self.addEventListener('activate', event =>{
-  const cacheWhitelist = [];
-  cacheWhitelist.push(CACHE_NAME);
-
-
-  event.waitUntil(
-    caches.keys().then(cacheNames => Promise.all(
-      cacheNames.map(cacheName=>{
-        if(!cacheWhitelist.includes(cacheName)){
-          return caches.delete(cacheName)
-        }
-      })
-    ))
-  )
-})
+self.addEventListener('fetch', event => {
+  // Never return an HTML document in response to failed image, CSS, or script requests.
+  if (event.request.mode !== 'navigate') return;
+  event.respondWith(fetch(event.request).catch(async () => {
+    const cache = await caches.open(CACHE_NAME);
+    return (await cache.match(OFFLINE_URL)) || Response.error();
+  }));
+});

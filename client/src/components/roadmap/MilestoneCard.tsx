@@ -24,7 +24,7 @@ export default function MilestoneCard({ chapterId, milestone, progress, onToggle
       <h4>{milestone.title}</h4>
       <p>{milestone.description}</p>
       {'note' in milestone && milestone.note && <p className="milestone-note">{milestone.note} {'sourceUrl' in milestone && milestone.sourceUrl && <a href={milestone.sourceUrl} target="_blank" rel="noopener noreferrer">Microsoft Learn ↗</a>}</p>}
-      <div className="milestone-progress"><span>YOUR PROGRESS</span><span>{counts.done} / {counts.total}</span></div>
+      <div className="milestone-progress"><span>OUR PROGRESS</span><span>{counts.done} / {counts.total}</span></div>
       <div className="milestone-progress-track" role="progressbar" aria-label={`${milestone.title} checklist progress`} aria-valuemin={0} aria-valuemax={counts.total} aria-valuenow={counts.done}><div style={{ width: `${percent}%` }} /></div>
       <details className="milestone-details">
         <summary>Explore the path <span aria-hidden="true">↗</span></summary>
